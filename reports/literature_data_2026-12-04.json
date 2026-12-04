@@ -1,0 +1,1544 @@
+{
+  "generated_at_utc": "2026-12-04T14:43:39.364910+00:00",
+  "days_back": 7,
+  "paper_count": 101,
+  "papers": [
+    {
+      "title": "MADSCAG: A Missingness-aware Early Warning System for Village-level Rice Pest Surveillance Under Reactive Monitoring",
+      "authors": "Mike Yuliana, Arthur Susilo, Riyadh Hadinah Ahtar Lakadimu, Weny Mistarika Rahmawati, Hendri Darmawan",
+      "publication_date": "2026-12-31",
+      "doi": "10.22266/ijies2026.1231.58",
+      "url": "https://doi.org/10.22266/ijies2026.1231.58",
+      "source": "OpenAlex / International journal of intelligent engineering and systems",
+      "abstract": "Rice pest patrols go where farmers report trouble, so the register measures the observer as much as the pest.A forecast fitted to it inherits that bias. Is the observation process better modelled than corrected away?MADSCAG, missingness-aware decoupled stages for capacity allocation and guidance, predicts attendance and conditional severity separately on an East Java register of 114,757 village-periods, scored once chronologically. After a gap, officers found an attack 87.1% of the time against 43.1%; attendance reaches AUC 0.789 against 0.662 for a visit-rate rule; intervals cover 90.0 to 90.5% marginally, 2.1% on the largest outbreaks; the better-ranked half of visited villages holds 64.9% of recorded severity, 30% above random. No accuracy advantage over a recurrent alternative is demonstrated. Reactive registers make the visit predictable and informative, but no decision product built on it beat simpler rules, the blindspot list included; validating missed outbreaks needs prospective sampling.",
+      "matched_query": "species distribution model invasive pest",
+      "topic": "ecological_modelling",
+      "relevance_score": 17,
+      "labels": [
+        "Ecological modelling",
+        "Outbreak response",
+        "Surveillance"
+      ]
+    },
+    {
+      "title": "Assessment of the susceptibility of Siberian larch (Larix sibirica) seedlings to the pine wood nematode Bursaphelenchus xylophilus",
+      "authors": "О. А. Кулинич, Е. Н. Арбузова, Чалкин Андрей Андреевич, Козырева Наталья Ивановна, Кажан Елизавета Андреевна",
+      "publication_date": "2026-12-01",
+      "doi": "10.31016/1998-8435-2026-20-4-652-667",
+      "url": "https://doi.org/10.31016/1998-8435-2026-20-4-652-667",
+      "source": "OpenAlex / Russian Journal of Parasitology",
+      "abstract": "The purpose of the research is to test the resistance/susceptibility of Siberian larch (Larix sibirica Ledeb.) to pine wilt disease caused by the nematode Bursaphelenchus xylophilus. Materials and methods. The experiment was done over 69 days in a lab. The variants included 6-year-old larch: 7 seedlings infected with B. xylophilus (inoculum 300 nematodes/plant), 7 infected with 1000 nematodes/plant, and 7 control seedlings injected with water. The average air temperature during the two-month observation period was 22.6 °C. Results and discussion. Our research has shown that Siberian larch seedlings are susceptible to B. xylophilus, and all plants showed symptoms of wilt. At the same time, shoot growth was observed in some trees at stages 3-4 of wilting. The first signs of pine wilt disease (PWD) in seedlings appeared after 15 days in both variants with nematode inoculum. The symptoms of PWD in conifers differed from the classic wilt symptoms observed in pines. Based on data from previous experiments and current research, it was concluded that the PWD symptoms in Siberian larch depended on the volume of nematode inoculum: the more nematodes there were in the initial inoculum, the fa",
+      "matched_query": "pine wood nematode management",
+      "topic": "pine_wood_nematode",
+      "relevance_score": 12,
+      "labels": [
+        "Pest management",
+        "Pine wood nematode"
+      ]
+    },
+    {
+      "title": "UAV-Based Crop Disease Severity Mapping: Evidence Requirements from Sensing to Field Decisions",
+      "authors": "Yan Zhu, Donglai Chen, Jisen Zhang, Xiang Qin, Xi Zheng",
+      "publication_date": "2026-12-01",
+      "doi": "10.1016/j.atech.2026.102811",
+      "url": "https://doi.org/10.1016/j.atech.2026.102811",
+      "source": "OpenAlex / Smart Agricultural Technology",
+      "abstract": "Unmanned aerial vehicle (UAV) disease-severity maps could support variable-rate fungicide application, in-season crop monitoring, breeding phenotyping, and epidemiological surveillance. Their value, however, depends on whether sensor outputs remain valid beyond controlled experiments. This review assesses the evidence supporting those four smart-agriculture decisions. This structured critical review examines 151 references, including 55 empirical UAV crop or managed-turf disease papers assessed from full text. Because the reported accuracy metrics were heterogeneous, we did not pool them. Instead, evidence was examined through four linked requirements: observability, measurement validity, external transfer, and decision utility. The overlapping tasks comprise detection (33 papers), severity-related assessment (37), canopy or plot symptom-region segmentation (17), geographic disease outputs (23), and implemented map-guided intervention (1). Seven papers present modeled severity, grade, or symptom-cover maps; none reports a validated individual-lesion segmentation assay using UAV imagery. Infection reporting comprises 11 artificial-only, 14 natural-only, three mixed, and 27 papers wi",
+      "matched_query": "pine wilt disease outbreak management",
+      "topic": "pine_wood_nematode",
+      "relevance_score": 10,
+      "labels": [
+        "Ecological modelling",
+        "Pest management",
+        "Surveillance"
+      ]
+    },
+    {
+      "title": "A direct 15-second DNA extraction method from pinewood strips facilitates field surveillance and quarantine of Bursaphelenchus xylophilus (pinewood nematode).",
+      "authors": "Sun Y, Chen Z, Zhu Y, Wang P, Meng S",
+      "publication_date": "2026 Dec",
+      "doi": "10.1002/ps.71137",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42482377/",
+      "source": "PubMed",
+      "abstract": "",
+      "matched_query": "Bursaphelenchus xylophilus surveillance",
+      "topic": "pine_wood_nematode",
+      "relevance_score": 10,
+      "labels": [
+        "Surveillance",
+        "Pine wood nematode"
+      ]
+    },
+    {
+      "title": "Monitoring farmland biodiversity using remote sensing",
+      "authors": "Caterina Barrasso, Stephanie Roilo, Antonia Dorea Ludwig, Vítězslav Moudrý, Jan Komárek",
+      "publication_date": "2027-02-23",
+      "doi": "10.19103/as.2027.0178.24",
+      "url": "https://doi.org/10.19103/as.2027.0178.24",
+      "source": "OpenAlex / Burleigh Dodds series in agricultural science",
+      "abstract": "Monitoring biodiversity in agricultural landscapes is essential for addressing global biodiversity decline. Emerging remote sensing and artificial intelligence technologies enable large-scale, low-impact and cost-effective assessments. This chapter provides a concise review of remote sensing applications for farmland biodiversity monitoring, structured around the Essential Biodiversity Variable framework. We examine plants, animals, fungi and microorganisms, and their habitats in productive and semi-natural areas. Spaceborne and airborne sensors effectively assess agroecosystem structure and functioning, and detect plants and large mammals with distinct spectral or phenological traits. UAV imagery and camera traps offer higher resolution for monitoring smaller or cryptic species. Remote sensing also supports indirect methods, such as species distribution modeling, to infer the occurrence of species that are difficult to detect. Key challenges include technological, methodological and operational limitations. Integrating multi-platform data, establishing shared benchmarks, and broadening taxonomic coverage, supported by policy incentives and farmer-friendly technologies, are essenti",
+      "matched_query": "ecological modelling pest management",
+      "topic": "ecological_modelling",
+      "relevance_score": 9,
+      "labels": [
+        "Ecological modelling",
+        "Surveillance"
+      ]
+    },
+    {
+      "title": "Reaction-diffusion models of invasive tree pest spread: Quantifying the expansion of oak processionary moth in the UK.",
+      "authors": "McKeown JP, Wadkin LE, Parker NG, Golightly A, Baggaley AW",
+      "publication_date": "2026 Dec",
+      "doi": "10.1016/j.mbs.2026.109824",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42874994/",
+      "source": "PubMed",
+      "abstract": "",
+      "matched_query": "species distribution model invasive pest",
+      "topic": "ecological_modelling",
+      "relevance_score": 9,
+      "labels": [
+        "Ecological modelling",
+        "Biological invasion"
+      ]
+    },
+    {
+      "title": "Population genomics reveals global invasion history of Bursaphelenchus xylophilus based on a high-quality gap-free reference genome.",
+      "authors": "Xiong X, Ning J, Li J, Sun S, Zhai W",
+      "publication_date": "2026 Dec",
+      "doi": "10.1002/ps.71222",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42613777/",
+      "source": "PubMed",
+      "abstract": "",
+      "matched_query": "integrated pest management invasive pest",
+      "topic": "pest_management",
+      "relevance_score": 9,
+      "labels": [
+        "Biological invasion",
+        "Pine wood nematode"
+      ]
+    },
+    {
+      "title": "Artificial intelligence and machine learning in agri-food systems: A comprehensive review of technological frontiers, socio-ethical barriers, and future roadmaps",
+      "authors": "Mohsen Abbod, Naser Safaie, Safaa N. Hussein",
+      "publication_date": "2027-01-01",
+      "doi": "10.30493/das.2026.010708",
+      "url": "https://doi.org/10.30493/das.2026.010708",
+      "source": "OpenAlex / DYSONA – Applied Science",
+      "abstract": "Economic prosperity and human health heavily depend upon a stable food supply chain in agriculture. This essential network is fortified by modern farming techniques through boosted productivity and durability. Novel approaches are necessitated by the escalating worldwide need for nutrition. Consequently, agricultural practices and food security are positioned to be profoundly transformed by Artificial Intelligence (AI) and Machine Learning (ML). In this review, cutting-edge applications of AI in agriculture were investigated. A specific focus on precision crop management, optimized resource use, climate-resilient farming systems, and advanced livestock monitoring was undertaken. The article highlights how operational efficiency and decision-making are enhanced across all phases of any agricultural production system, such as planting, irrigation, pest control, harvesting, aquaculture, food safety, and post-harvest handling. This efficiency is attributed to the massive, heterogeneous datasets usually evaluated by AI frameworks to produce practical conclusions. Despite this promise, critical hurdles must be resolved to unlock the complete capabilities of AI in agriculture. Such barrie",
+      "matched_query": "forest pest management outbreak",
+      "topic": "pest_management",
+      "relevance_score": 8,
+      "labels": [
+        "Pest management",
+        "Surveillance"
+      ]
+    },
+    {
+      "title": "Assessing the risk of natural dispersal of marine non-indigenous species: a tool to support compliance with the Ballast Water Management Convention",
+      "authors": "Flemming Thorbjørn Hansen, Frank Stuer‐Lauridsen",
+      "publication_date": "2027-06-07",
+      "doi": "10.3391/mbi.2027.18.26-006",
+      "url": "https://doi.org/10.3391/mbi.2027.18.26-006",
+      "source": "OpenAlex / Management of Biological Invasions",
+      "abstract": "The Ballast Water Management Convention (BWMC) sets strict ballast water discharge criteria as a mitigation measure for preventing the introduction of marine non-indigenous species (NIS). Exemptions can be granted by national authorities for specific shipping routes or designated Same-Risk-Areas (SRAs). Designation of an SRA requires a risk assessment (RA) showing that spread of NIS via ballast water is low compared to natural dispersal. Biophysical modelling and marine connectivity analyses of target species and their pelagic life-stages have been proposed to support an SRA RA. However, these analyses typically require highly specialized expertise and substantial work hours to develop tailored models that account for species-specific dispersal traits, habitat preferences and environmental tolerances. Here we present a new web-based tool for rapid assessment of the risk of natural dispersal of marine NIS in the transboundary waters of Denmark, Sweden and Germany. The tool is based on a Marine Connectivity Database which constitutes an extensive number of precalculated connectivity matrices derived from biophysical simulations. We demonstrate the application of the tool for rapid as",
+      "matched_query": "early detection rapid response invasive species",
+      "topic": "outbreak_management",
+      "relevance_score": 7,
+      "labels": [
+        "Ecological modelling"
+      ]
+    },
+    {
+      "title": "Next Generation Intelligent Transportation through Disaster Aware Privacy Preserving Federated Learning",
+      "authors": "T. Srinivasa Rao, D. Venkatarami Reddy, Radhamma Erigela, B. Swetha, B. Balaji",
+      "publication_date": "2027-01-01",
+      "doi": "10.5829/ije.2027.40.05b.04",
+      "url": "https://doi.org/10.5829/ije.2027.40.05b.04",
+      "source": "OpenAlex / International Journal of Engineering",
+      "abstract": "The growing challenges posed by rapid urbanization and increased vehicle density have highlighted the need for precise and privacy-preserving traffic flow prediction models. Traditional centralized learning methods involve aggregating privacy-sensitive traffic flow data, which poses severe privacy, scalability, and governance issues. To overcome these issues, this paper presents a disaster-aware privacy-preserving federated learning (PP-FL) solution for multi-city traffic flow prediction in heterogeneous and non-IID data settings. Each city separately trains a local deep learning model using local traffic, environmental, and disaster-related data, while only privacy-protected model updates are exchanged with a central aggregator. The proposed solution leverages secure aggregation and differential privacy to ensure data privacy and facilitate efficient cross-city knowledge sharing. Extensive experiments on multi-modal urban traffic datasets, including junction-level surveillance traffic data, highway traffic time-series data, and disaster-influenced traffic data, validate that the proposed solution outperforms state-of-the-art centralized and federated learning baselines by up to 8-",
+      "matched_query": "plant disease management surveillance",
+      "topic": "pest_management",
+      "relevance_score": 7,
+      "labels": [
+        "Ecological modelling",
+        "Surveillance"
+      ]
+    },
+    {
+      "title": "RNA Interference-Based Management of Forest Pests and Pathogens: A Systematic Review of Efficacy and Delivery Strategies",
+      "authors": "Karthik KC, Manju Elizabeth P",
+      "publication_date": "2026-12-02",
+      "doi": "10.17605/osf.io/6tk43",
+      "url": "https://doi.org/10.17605/osf.io/6tk43",
+      "source": "OpenAlex / Open Science Framework",
+      "abstract": "1. Background and rationale Forest insects, plant-parasitic nematodes and microbial pathogens threaten forest health, tree survival, biodiversity and the ecosystem services provided by forests. Conventional management approaches can be difficult to apply across extensive forest landscapes and may raise concerns about persistence, feasibility and effects on non-target organisms. RNA interference (RNAi) is a sequence-guided gene-silencing mechanism that offers a potential means of targeting essential genes or pathogenicity-related functions in pests and pathogens. Experimental studies of RNAi in forestry are distributed across different taxa, target genes, delivery methods and experimental settings. A systematic synthesis is required to characterise this evidence, evaluate its reported efficacy and specificity, and identify the barriers to translation into forest protection. 2. Aim and objectives The aim is to systematically identify, characterise and synthesise experimental studies applying RNAi to forest pests and pathogens, with emphasis on target organisms, gene functions, delivery approaches, efficacy, specificity and field relevance. 1. Identify the forest pest and pathogen gro",
+      "matched_query": "pine wood nematode management",
+      "topic": "pine_wood_nematode",
+      "relevance_score": 7,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Behavioral ecology limits the utility of environmental DNA surveillance during early invasion of the yellow-legged hornet (Vespa velutina).",
+      "authors": "Deutsch KR, Bartlett LJ, Epperson KJ, Fulton JC, Willoughby AR",
+      "publication_date": "2026 Dec 3",
+      "doi": "10.1002/ps.71501",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133879/",
+      "source": "PubMed",
+      "abstract": "",
+      "matched_query": "plant disease management surveillance",
+      "topic": "pest_management",
+      "relevance_score": 7,
+      "labels": [
+        "Surveillance",
+        "Biological invasion"
+      ]
+    },
+    {
+      "title": "Evaluating the impact of antiviral post-exposure prophylaxis for health-care workers during orthoebolavirus outbreaks: a modelling study.",
+      "authors": "Stapley JN, Ko Y, Jeyapragasan G, Chan EMG, Walekhwa AW",
+      "publication_date": "2026 Dec",
+      "doi": "10.1016/S1473-3099(26)00437-8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42641633/",
+      "source": "PubMed",
+      "abstract": "",
+      "matched_query": "plant disease outbreak response",
+      "topic": "outbreak_management",
+      "relevance_score": 7,
+      "labels": [
+        "Ecological modelling",
+        "Outbreak response"
+      ]
+    },
+    {
+      "title": "Prevention of Destructive Fishing in the Waters of Tual City: Effective Surveillance and Law Enforcement Strategies",
+      "authors": "Suharta ., Sigit Bintoro, Riyan Maulana, Ismi Isti Anah",
+      "publication_date": "2089",
+      "doi": "10.54660/.ijmrge.2025.6.1.2089-2094",
+      "url": "https://doi.org/10.54660/.ijmrge.2025.6.1.2089-2094",
+      "source": "Crossref / International Journal of Multidisciplinary Research and Growth Evaluation",
+      "abstract": "<jats:p>Destructive fishing in the waters of Tual City remains a significant environmental and socio-economic issue, threatening marine biodiversity and the livelihoods of local fishermen. This study analyzes the problem using a SWOT approach, identifying strengths such as existing government regulations and rich marine resources, weaknesses including limited enforcement capacity and economic dependence on harmful fishing practices, opportunities such as growing global demand for sustainable seafood, and threats like illegal fishing and climate change. Based on the SWOT analysis, several policy recommendations are proposed, including strengthening law enforcement, promoting sustainable alternative livelihoods, enhancing education and awareness programs, expanding marine protected areas (MPAs), and creating market incentives for responsible fisheries. These strategies aim to transition Tual City towards sustainable fisheries management, balancing environmental conservation with economic development. Effective implementation of these policies will not only mitigate destructive fishing but also ensure long-term resilience for both the ecosystem and local fishing communities.</jats:p>",
+      "matched_query": "Bursaphelenchus xylophilus surveillance",
+      "topic": "pine_wood_nematode",
+      "relevance_score": 6,
+      "labels": [
+        "Surveillance"
+      ]
+    },
+    {
+      "title": "GEOECONOMIC REVALUATION OF ŠIBENIK’S ROLE IN STRENGTHENING CROATIA’S POSITION IN CANTON 10 OF THE FEDERATION OF BOSNIA AND HERZEGOVINA - THE STRATEGIC IMPORTANCE OF THE CROATIAN REGIONAL CITY OF ŠIBENIK",
+      "authors": "Marko Šarić",
+      "publication_date": "2026-12-31",
+      "doi": "10.30892/rrgp.282101-402",
+      "url": "https://doi.org/10.30892/rrgp.282101-402",
+      "source": "OpenAlex / GeoJournal of Tourism and Geosites",
+      "abstract": "his paper analyzes the necessity of transforming the perception of the city of Shibenik from a predominantly tourist center into a key logistical and distribution hub for the hinterland of Western Bosnia (Canton 10). In the context of 2026, marked by the intensification of Bosnia and Herzegovina's EU accession negotiations and the redefinition of global supply chains, Shibenik is positioned as the primary maritime exit for the resource-rich areas of Livno, Tomislavgrad, and Kupres. The central thesis, supported by the author's previous research on geoeconomic pressures from the Italy–Hungary–Serbia triangle, indicates that strengthening the Šibenik–Canton 10 axis is not merely an economic interest but a national security imperative. Utilizing PEST and SWOT analyses, the paper demonstrates how strategic control of the transport route via Knin and Strmica serves as a bulwark against attempts at the regional marginalization of Croatian ports and logistical corridors. Finally, the paper proposes the implementation of a \"soft power\" model through the development of cross-border economic zones, whereby Shibenik becomes an instrument for the deep integration of the Croatian economic space",
+      "matched_query": "surveillance network optimization pest",
+      "topic": "outbreak_management",
+      "relevance_score": 6,
+      "labels": [
+        "Ecological modelling",
+        "Pest management"
+      ]
+    },
+    {
+      "title": "Minimally invasive monitoring of acute liver injury using ROS-responsive gold aggregates for urinary readout.",
+      "authors": "Wang S, Fang H, Xie X, Wu Z, Xiao K",
+      "publication_date": "2026 Dec 1",
+      "doi": "10.1016/j.bios.2026.119136",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42617511/",
+      "source": "PubMed",
+      "abstract": "",
+      "matched_query": "early detection rapid response invasive species",
+      "topic": "outbreak_management",
+      "relevance_score": 6,
+      "labels": [
+        "Surveillance",
+        "Biological invasion"
+      ]
+    },
+    {
+      "title": "Unveiling Mucorales infections: A cutting-edge longitudinal imaging approach for real-time infection and host-response monitoring in Galleria mellonella and mouse models.",
+      "authors": "Resendiz-Sharpe A, Kandelbauer C, Navarro Mendoza MI, Lemmens G, Scheler J",
+      "publication_date": "2026 Dec",
+      "doi": "10.1080/21505594.2026.2688582",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42464473/",
+      "source": "PubMed",
+      "abstract": "",
+      "matched_query": "plant disease outbreak response",
+      "topic": "outbreak_management",
+      "relevance_score": 6,
+      "labels": [
+        "Ecological modelling",
+        "Surveillance"
+      ]
+    },
+    {
+      "title": "Investigation and Optimization of Air Pollution Risk by a Multi-criteria Decision Making Method Using Fuzzy TOPSIS: A Case Study of Construction Workers",
+      "authors": ", Eghbal Sekhavati, Reza Jalilzadeh Yengejeh,",
+      "publication_date": "2121-10-1",
+      "doi": "10.32598/jaehr.9.4.1229",
+      "url": "https://doi.org/10.32598/jaehr.9.4.1229",
+      "source": "Crossref / Journal of Advances in Environmental Health Research",
+      "abstract": "<jats:p>Background: Investigating human health during work importantly affect the safety and efficiency of the society. Different types of activity, including industrial, constructional, heavy duty ones, etc., affect the health of workers during their activities. In this study, the Multi-Objective Decision-Making (MODM) method was combined with fuzzy TOPSIS to investigate and optimize the air pollution risk affecting the health and safety of construction workers of Lar City, Fars Province, Iran. Methods: The comparison matrices (binary) and the Phillips–Perron test of different criteria and sub-criteria of health risk, including safety view, safety efficiency, understanding the risk, and risk investigation, were assessed to find the most influential factors for the optimization of the health risk of the workers. Results: Accordingly, the results indicated that “understanding the risk” followed by “safety efficiency” affected the health risk of the construction workers the most. However, among the sub-criteria, the most effective ones were “worker knowledge”, “manager knowledge”, “logistic specialized managers”, “modern facilities”, and “modern technology”. The selection of the line",
+      "matched_query": "risk mapping invasive species",
+      "topic": "ecological_modelling",
+      "relevance_score": 5,
+      "labels": [
+        "Ecological modelling",
+        "Pest management"
+      ]
+    },
+    {
+      "title": "Assessment of Human Health Risk and Surface Soil Contamination by Some Toxic Elements in Arak City, Iran",
+      "authors": ", Meghdad Bineshpour, Khoshnaz Payandeh, , Ahad Nazarpour",
+      "publication_date": "2121-10-1",
+      "doi": "10.32598/jaehr.9.4.1233",
+      "url": "https://doi.org/10.32598/jaehr.9.4.1233",
+      "source": "Crossref / Journal of Advances in Environmental Health Research",
+      "abstract": "<jats:p>Background: Population growth, numerous factories, and many vehicles are the primary sources of environmental pollution and toxic elements in the industrial city of Arak, Iran. Methods: In June 2016, a total of 30 toxic element samples were taken from surface soils to examine their contents of lead (Pb), Zinc (Zn), Copper (Cu), Nickel (Ni), Arsenic (As), Chromium (Cr), and Cadmium (Cd). The samples were collected from 0 to 20 cm depth and measured using Atomic Absorption Spectroscopy (AAS) (PG990 Model). Results: The results showed that the mean concentrations of all toxic elements except arsenic had a higher value than the background values in the world. The Top Enrichment Factor (TEF) of toxic elements of nickel, chromium, lead, and copper was higher than other elements. The Potential Ecological Risk (PER) index showed high and very high risk for the elements. For all elements, the Hazard Index (HI) values were higher for children than for adults. Moreover, the results of carcinogenic health risk assessment (Carcinogenicity Risk [CR]) of the toxic elements for Cr in children with an average value of 0.001 and adults with an average value of 3.81e-04 showed that the CR of ",
+      "matched_query": "risk mapping invasive species",
+      "topic": "ecological_modelling",
+      "relevance_score": 5,
+      "labels": [
+        "Ecological modelling"
+      ]
+    },
+    {
+      "title": "Leachate-Induced Groundwater Contamination Near the Pugu Kinyamwezi Dumpsite, Dar es Salaam, Tanzania: Hadrochemical Facies and Pollution Risks",
+      "authors": "Leopord Sibomana Leonard",
+      "publication_date": "2027-03-30",
+      "doi": "10.52293/wes.1206.1103",
+      "url": "https://doi.org/10.52293/wes.1206.1103",
+      "source": "OpenAlex / Water and Environmental Sustainability",
+      "abstract": "This study assessed the impact of leachate induced groundwater contamination near the Pugu Kinyamwezi dumpsite and associated pollution risks - the region's largest dumpsite by landmass and waste volume. Groundwater samples were collected from ten stations around the dumpsite, including one control station, with physicochemical parameters analyzed at Ardhi University’s Environmental Engineering Laboratory. Key parameters analyzed included pH, electrical conductivity (EC), total dissolved solids (TDS), major cations (Ca²⁺, Mg²⁺, Na⁺, K⁺), anions (NO₃⁻, Cl⁻, SO₄²⁻, HCO₃⁻), and selected heavy metals (Fe, Mn, Zn, Pb, Cu). Aquachem modeling was used to assess water types and hydrochemical evolution. The results revealed that most groundwater samples met East African Standards (EAS 12:2018) and WHO drinking water standards. However, three stations (S5, S6, and S8) showed elevated levels of magnesium (up to 896.61 mg/L), nitrate (100.32 mg/L), and electrical conductivity (up to 2245 µS/cm), indicating contamination linked to landfill leachate. pH levels at several stations were below acceptable limits (<6.5), suggesting acidic conditions unfavorable for potable use. Elevated chloride of u",
+      "matched_query": "plant disease management surveillance",
+      "topic": "pest_management",
+      "relevance_score": 5,
+      "labels": [
+        "Ecological modelling",
+        "Pest management"
+      ]
+    },
+    {
+      "title": "Farmland biodiversity monitoring in Europe: Germany",
+      "authors": "Christian Levers, Damien Finn, Sebastian Klimek, Demetra Rákosy, Wiebke Sickel",
+      "publication_date": "2027-02-23",
+      "doi": "10.19103/as.2027.0178.04",
+      "url": "https://doi.org/10.19103/as.2027.0178.04",
+      "source": "OpenAlex / Burleigh Dodds series in agricultural science",
+      "abstract": "Germany lacks a standardised and coordinated farmland biodiversity monitoring framework. However, several independent and heterogeneous programmes generate datasets for farmland-related biodiversity assessments. These programmes have limitations, including limited taxonomic coverage, lack of long-term trends, and insufficient data on agricultural land use/management, affecting the early detection of declining ecosystem conditions. MonViA, launched in 2019, is a nationwide, representative, and science-based framework that addresses key gaps in farmland biodiversity monitoring, aiming to develop monitoring concepts and indicators for agri-environmental policy for Germany. MonViA complements existing monitoring programmes with its farmland focus, national-level indicators on habitat, species, and genetic diversity, and modular design. The chapter outlines key steps towards an integrated farmland biodiversity monitoring in Germany through improved survey designs, novel survey methods, and advancements in data management, access, and integration. Strengthening farmland biodiversity monitoring and integrating it into policy and practice is urgently needed for supporting effective conserv",
+      "matched_query": "ecological modelling pest management",
+      "topic": "ecological_modelling",
+      "relevance_score": 5,
+      "labels": [
+        "Outbreak response",
+        "Surveillance"
+      ]
+    },
+    {
+      "title": "Evaluate the Problems of Apis bee Apiaries in Soconusco, Chiapas, Mexico",
+      "authors": "Viviana Elizabeth Espinosa Aquino, Luz Maribel Escobar de León, Elvis Stefano Mota Ranjel, Julieta J Grajales-Conesa, José Alfonso López-García",
+      "publication_date": "2027-01-01",
+      "doi": "10.51458/bstd.2026.50",
+      "url": "https://doi.org/10.51458/bstd.2026.50",
+      "source": "OpenAlex / Bee Studies- Apiculture Research Institute",
+      "abstract": "The efficiency of honey production in apiaries depends largely on the work capacity and health of the bees in charge of this activity. Sanitary management in apiaries and hives is not entirely effective, revealing that the chemicals used can affect the behavior of workers, reduce their immunological capacity, and compromise the quality of the honey. The lack of alternative treatments and the lack of available information on natural products makes it important to search for less harmful solutions that are accessible to honeybee producers. The objective of this study was to determine the existing problems in apiaries in Soconusco, Chiapas. After conducting interviews and inspecting the apiaries, samples were taken from infected and uninfected apiaries and analyzed with ADP medium in the laboratory to identify the fungi causing the problem in the production boxes. These fungi were analyzed using a lactophenol blue staining technique under a microscope. In addition to Apis mellifera, the attending producers from some regions of Soconusco, Chiapas, presented other species of honey-producing bees. Among the issues considered, producers do not apply natural alternative products for pest a",
+      "matched_query": "integrated pest management invasive pest",
+      "topic": "pest_management",
+      "relevance_score": 5,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Integrated Ecological Strategies for the Management of Fruit Flies (Bactrocera dorslis spp.) in Citrus Agroecosystems",
+      "authors": "Azeem Maqsood, Muhammad Talha Bin Zahid, Hafiz Muhammad Usman, Waqar Sattar, Umer Raza",
+      "publication_date": "2026-12-29",
+      "doi": "10.71454/pa.004.06.0309a",
+      "url": "https://doi.org/10.71454/pa.004.06.0309a",
+      "source": "OpenAlex / Planta Animalia",
+      "abstract": "Fruit flies (Bactrocera dorsalis spp.) represent one of the most destructive pest complexes in citrus agroecosystems, causing severe yield losses, quality deterioration, and restrictions on international market access. Their polyphagous nature, high reproductive potential, and strong adaptability make management particularly challenging under tropical and subtropical conditions. Excessive reliance on synthetic insecticides has led to environmental contamination, disruption of natural enemies, pesticide resistance, and food safety concerns, necessitating the adoption of sustainable alternatives. This review synthesizes integrated ecological strategies for the effective management of fruit flies in citrus production systems, with an emphasis on reducing chemical dependence while maintaining effective pest suppression. The paper examines the biology, ecology, population dynamics, and damage mechanisms of Bactrocera spp., highlighting key drivers influencing infestation patterns. A comprehensive evaluation of cultural, mechanical, biological, behavioural, host plant–based, and environmentally sound chemical control measures is presented within an Integrated Pest Management (IPM) framew",
+      "matched_query": "outbreak prediction invasive pest",
+      "topic": "outbreak_management",
+      "relevance_score": 5,
+      "labels": [
+        "Pest management"
+      ]
+    },
+    {
+      "title": "Contemporary Māori views on feral and companion cat management: results from an online survey",
+      "authors": "Helen W. Nathan, Margaret C. Stanley",
+      "publication_date": "2026-12-01",
+      "doi": "10.1071/pc26069",
+      "url": "https://doi.org/10.1071/pc26069",
+      "source": "OpenAlex / Pacific Conservation Biology",
+      "abstract": "Context Management of cats is a hot topic in Aotearoa New Zealand, given their dual status as pests when feral, and as companion animals when owned. However, Māori views on this topic are not well documented, despite their status as key governance partners. Aims and methods To address this gap, we conducted a questionnaire investigating attitudes towards the management of feral and companion cats, targeted exclusively to Māori. Key results Most respondents supported control of feral cats, although the methods were important. Support was strongest for methods perceived to avoid unintended harm to wildlife, pets, and mahinga kai. The least supported methods were toxins, especially when applied aerially. Greater regulation of companion cats was generally supported, except for mandatory confinement to indoors or the owner’s property. Concern for animal welfare was a consistent theme across perspectives on the management of both feral and companion cats. Many respondents supported Māori participation in cat management. Concepts from Te Ao Māori including kaitiakitanga, mana whenua, and tikanga featured strongly in answers to open-ended questions, as well as a desire for Māori to be acti",
+      "matched_query": "pest eradication containment",
+      "topic": "pest_management",
+      "relevance_score": 5,
+      "labels": [
+        "Pest management",
+        "Surveillance"
+      ]
+    },
+    {
+      "title": "Symptom-based detectability of forest pests and diseases in visible-light UAV imagery: a systematic review and evidence appraisal",
+      "authors": "Chaoyin He, Kunyi Deng, Zhongrui Zhang, Xingting Chen, Taizhao Li",
+      "publication_date": "2026-12-01",
+      "doi": "10.3389/ffgc.2026.2015093",
+      "url": "https://doi.org/10.3389/ffgc.2026.2015093",
+      "source": "OpenAlex / Frontiers in Forests and Global Change",
+      "abstract": "Introduction Visible-light (RGB) cameras are the default payload of small unmanned aerial vehicles, and they now supply most of the imagery used to map forest pests and diseases. Reviews of this literature have been largely descriptive, so it remains unclear what the reported accuracies actually measure. Methods We conducted a systematic review following PRISMA 2020. Two databases and citation searching yielded 2,975 records, of which 172 studies met the eligibility criteria. We extracted 76 study-level quantitative results, graded each study for evidential strength, and synthesized the results descriptively by task type, symptom stage and evidence grade. Results Reported performance is high: median mAP@0.5 for object detection was 89.3% (interquartile range 84.1 to 93.4, n = 9), median intersection over union for segmentation was 75.5% (71.8 to 89.7, n = 6), and median overall accuracy for classification and severity grading was 87.2% (77.6 to 93.2, n = 24). Accuracy did not decline as symptom stage moved from pre-visual to symptomatic (median 87.9%, 82.6% and 87.0% respectively). Evidence grade also failed to predict reported accuracy: grade A studies reported a median of 83.1% a",
+      "matched_query": "Bursaphelenchus xylophilus surveillance",
+      "topic": "pine_wood_nematode",
+      "relevance_score": 5,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "A Hybrid ConvLSTM Transfer Learning Framework for Cross-regional Prediction of Arecanut Disease Intensity",
+      "authors": "Bharathi K, Ashwini B, Shrikanth Rao S K, Prathibha V H",
+      "publication_date": "2026-11-30",
+      "doi": "10.22266/ijies2026.1130.06",
+      "url": "https://doi.org/10.22266/ijies2026.1130.06",
+      "source": "OpenAlex / International journal of intelligent engineering and systems",
+      "abstract": "Accurate prediction of arecanut fruit-rot disease risk is challenging because disease development is influenced by spatial variation, temporal weather dynamics, and delayed meteorological effects. This study proposes a Hybrid Convolutional Long Short-Term Memory (ConvLSTM) transfer-learning framework for cross-regional prediction of arecanut disease-risk levels using Karnataka as the source domain and Kerala as the target domain. The framework jointly models spatio-temporal meteorological sequences and lagged weather information, with disease intensity classified into Low, Moderate, and Severe risk categories. The Karnataka model was trained chronologically using 80% of observations for training and 20% for validation. The optimized source-domain weights were transferred to Kerala for target-domain adaptation. Karnataka and Kerala were represented using 4 × 5 and 2 × 5 spatial grids, respectively. Experiments used seeds 42, 52, and 62. The Hybrid ConvLSTM achieved mean 94.53 ± 2.32% accuracy and 98.26 ± 0.51% ROC-AUC on Karnataka. On Kerala, the scratch-trained Hybrid ConvLSTM achieved mean 84.69 ± 1.09% accuracy, 68.43 ± 2.92% balanced accuracy, 69.32 ± 2.26% macro F1-score, and 8",
+      "matched_query": "pine wilt disease outbreak management",
+      "topic": "pine_wood_nematode",
+      "relevance_score": 5,
+      "labels": [
+        "Ecological modelling"
+      ]
+    },
+    {
+      "title": "From target to field: Frontiers of RNA interference in pest management.",
+      "authors": "Song YL, Zhang FX, Du YX, Zhang SS, Li CC",
+      "publication_date": "2026 Dec 2",
+      "doi": "10.1111/1744-7917.70399",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127934/",
+      "source": "PubMed",
+      "abstract": "",
+      "matched_query": "pest outbreak management",
+      "topic": "outbreak_management",
+      "relevance_score": 5,
+      "labels": [
+        "Pest management"
+      ]
+    },
+    {
+      "title": "Optimizing pest management strategies: a framework applied to pine wilt disease.",
+      "authors": "Zhou H, Li Y, Zhang H, Li C, Hu H",
+      "publication_date": "2026 Dec",
+      "doi": "10.1002/ps.71168",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42649619/",
+      "source": "PubMed",
+      "abstract": "",
+      "matched_query": "integrated pest management invasive pest",
+      "topic": "pest_management",
+      "relevance_score": 5,
+      "labels": [
+        "Pest management",
+        "Pine wood nematode"
+      ]
+    },
+    {
+      "title": "237Chapter 15 Cognitive Liberty and the “Human Intelligence” Pillar: Legal Frontiers of Neuro-surveillance",
+      "authors": "Raneeta Pal, Ravi Kant",
+      "publication_date": "2027-4-15",
+      "doi": "10.1515/9783112237687-015",
+      "url": "https://doi.org/10.1515/9783112237687-015",
+      "source": "Crossref / Data-Driven Sustainable Workforce Analytics",
+      "abstract": "",
+      "matched_query": "Bursaphelenchus xylophilus surveillance",
+      "topic": "pine_wood_nematode",
+      "relevance_score": 4,
+      "labels": [
+        "Surveillance"
+      ]
+    },
+    {
+      "title": "23. A Pandemic of Containment",
+      "authors": "",
+      "publication_date": "2027-12-31",
+      "doi": "10.18574/nyu/9781685901844.003.0032",
+      "url": "https://doi.org/10.18574/nyu/9781685901844.003.0032",
+      "source": "Crossref / Why Did I Not Die with My Family?",
+      "abstract": "",
+      "matched_query": "pest eradication containment",
+      "topic": "pest_management",
+      "relevance_score": 4,
+      "labels": [
+        "Pest management"
+      ]
+    },
+    {
+      "title": "2. Death and Surveillance on Jim Crow Land",
+      "authors": "",
+      "publication_date": "2027-12-31",
+      "doi": "10.4159/9780674308657-003",
+      "url": "https://doi.org/10.4159/9780674308657-003",
+      "source": "Crossref / Perilous Passages",
+      "abstract": "",
+      "matched_query": "Bursaphelenchus xylophilus surveillance",
+      "topic": "pine_wood_nematode",
+      "relevance_score": 4,
+      "labels": [
+        "Surveillance"
+      ]
+    },
+    {
+      "title": "Evidence for the eradication of bitou bush (Chrysanthemoides monilifera subsp. rotundata) from Western Australia",
+      "authors": "Kathryn L. Batchelor, Bruce L. Webber, J. K. Scott",
+      "publication_date": "2026-12-02",
+      "doi": "10.1007/s10530-026-03991-4",
+      "url": "https://doi.org/10.1007/s10530-026-03991-4",
+      "source": "OpenAlex / Biological Invasions",
+      "abstract": "Bitou bush, Chrysanthemoides monilifera subsp. rotundata, is a Weed of National Significance in Australia where it invades coastal dune ecosystems. A single infestation was discovered in Western Australia in 2012 at Kwinana, 50 km south of the capital Perth. Over the following 14 years, annual surveys of the area (up to 450 ha) delimited, contained and removed all plants and exhausted the soil seedbank. Using remote sensing (drones, planes) and on-foot surveys, we removed 1798 plants (174 large, 538 small and 1086 seedlings) between 2012 and 2023. 2018 was the last opportunity this species had to reproduce and no plants or seedlings have been found since 2023. With soil seedbank longevity in Kwinana estimated to be 5–8 years, these results support local extirpation for bitou bush from Kwinana after 14 years of surveys. Bitou bush has never been reported from elsewhere in the state, despite a high likelihood of reporting across areas where naturalisation is possible, meaning extirpation of the Kwinana population can be reasonably considered evidence of eradication from Western Australia. Our findings from this program support a three-part approach to extirpation using multiple surve",
+      "matched_query": "pest eradication containment",
+      "topic": "pest_management",
+      "relevance_score": 4,
+      "labels": [
+        "Pest management",
+        "Surveillance"
+      ]
+    },
+    {
+      "title": "Better-B Resilience Survey",
+      "authors": "James Williams, Line Wahlqvist",
+      "publication_date": "2026-12-01",
+      "doi": "10.5281/zenodo.24715753",
+      "url": "https://doi.org/10.5281/zenodo.24715753",
+      "source": "OpenAlex / Zenodo (CERN European Organization for Nuclear Research)",
+      "abstract": "Following the spread of the Varroa mite, several other IAS have become serious threats to honey bees in Europe. This report focuses on the three species identified by the project as of concern for the EU beekeeping sector: the yellow-legged Asian hornet (Vespa velutina nigrithorax), Tropilaelaps mites (Tropilaelaps spp.) and the small hive beetle (Aethina tumida). Effective management of these species depends not only on technical measures but also on awareness, coordinated action and access to reliable information. In addition, the risks of IAS may be intensified by a changing climate and globalised trade. The survey aimed to assess the vulnerability and preparedness of the EU beekeeping sector in relation to these IAS. Specifically, it set out to: assess awareness and knowledge of the three IAS, including reporting procedures, contingency plans and EU-level response mechanisms; describe perceptions of the threat and impacts of the IAS, and of the drivers of their spread; compare the perceived preparedness of national and EU authorities across key areas of IAS response; examine communication and knowledge exchange between the actors involved, and the barriers to it; gauge views on",
+      "matched_query": "pest eradication containment",
+      "topic": "pest_management",
+      "relevance_score": 4,
+      "labels": [
+        "Surveillance"
+      ]
+    },
+    {
+      "title": "Dynamic pine wilt disease risk and disproportionate ecosystem-service exposure in China's forests.",
+      "authors": "Hu B, Huang W, Zhang B, Jiao Q, Cheng X",
+      "publication_date": "2026 Nov 30",
+      "doi": "10.1016/j.envres.2026.126322",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110078/",
+      "source": "PubMed",
+      "abstract": "",
+      "matched_query": "forest pest management outbreak",
+      "topic": "pest_management",
+      "relevance_score": 4,
+      "labels": [
+        "Pine wood nematode"
+      ]
+    },
+    {
+      "title": "Blackbirds may recognize venomous snakes without ever encountering them",
+      "authors": "",
+      "publication_date": "Sat, 28 Nov 2026 22:18:11 EST",
+      "doi": "",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
+      "source": "RSS / Exotic Species News -- ScienceDaily",
+      "abstract": "Red-winged blackbirds may possess a remarkable ability to distinguish dangerous snakes from relatively harmless ones, even without previous experience encountering them. Researchers at Oregon State University discovered that these fiercely protective birds routinely attacked lifelike models of nonvenomous gopher snakes but almost never physically struck rattlesnakes.",
+      "matched_query": "RSS relevance filter",
+      "topic": "rss",
+      "relevance_score": 3,
+      "labels": [
+        "Ecological modelling"
+      ]
+    },
+    {
+      "title": "The Relationship Between Perfectionism, Early Maladaptive Schemas, Attachment Styles, and Body Image Concern by the Mediating Role of Self-esteem in Cosmetic Surgery Applicants",
+      "authors": ", Fatemeh Moghadam, Hossein Ebrahimi Moghadam, , Pantea Jahangir",
+      "publication_date": "2121-2-1",
+      "doi": "10.32598/jccnc.7.1.351.1",
+      "url": "https://doi.org/10.32598/jccnc.7.1.351.1",
+      "source": "Crossref / Journal of Client-Centered Nursing Care",
+      "abstract": "<jats:p>Background: Psychological characteristics could significantly impact applications for cosmetic surgery as well as precognition and satisfaction with surgery. The present study aimed to investigate the relationship between perfectionism, early maladaptive schemas, attachment styles, and body image concern by the mediating role of self-esteem in cosmetic surgery applicants. Methods: This was a predictive correlational study. The statistical population of the study included all female applicants for cosmetic surgery referring to cosmetic surgery centers in Tehran City, Iran, in 2020. A sample size of 400 women was selected based on Klein’s model (2016). The required data were collected by Rosenberg Self-Esteem Scale (RSES) (1989), Multidimensional Perfectionism Scale (MPS), Young Schema Questionnaire (YSQ-S3), Adult Attachment Scale (AAS), and Body Image Concern Inventory (BICI), and analyzed using Pearson correlation coefficient and structural equations in SPSS and AMOS. Results: The obtained results signified a significant relationship between perfectionism, early maladaptive schemas, attachment styles, self-esteem, and body image concerns (P&lt;0.01). Furthermore, the modif",
+      "matched_query": "early detection rapid response invasive species",
+      "topic": "outbreak_management",
+      "relevance_score": 3,
+      "labels": [
+        "Ecological modelling"
+      ]
+    },
+    {
+      "title": "Introducing a conceptual model of brand orientation within the context of Social Entrepreneurial Businesses",
+      "authors": "Holger Schmidt, Carsten Baumgarth",
+      "publication_date": "2114-12-10",
+      "doi": "10.15556/ijsim.01.01.004",
+      "url": "https://doi.org/10.15556/ijsim.01.01.004",
+      "source": "Crossref / International Journal of Strategic Innovative Marketing",
+      "abstract": "",
+      "matched_query": "individual-based model invasive pest",
+      "topic": "ecological_modelling",
+      "relevance_score": 3,
+      "labels": [
+        "Ecological modelling"
+      ]
+    },
+    {
+      "title": "Barriers to Adaptation of Information and Communication Technologies : An Ecological Model Perspective",
+      "authors": "Nimmy Maria Joseph, P. E. Thomas",
+      "publication_date": "2108-4-1",
+      "doi": "10.29070/27/57485",
+      "url": "https://doi.org/10.29070/27/57485",
+      "source": "Crossref / Contemporary Social Sciences",
+      "abstract": "",
+      "matched_query": "agent-based model pest spread",
+      "topic": "ecological_modelling",
+      "relevance_score": 3,
+      "labels": [
+        "Ecological modelling"
+      ]
+    },
+    {
+      "title": "Enhanced Recovery and Reduced Complications with Minimally Invasive Coronary Artery Bypass Grafting Compared to Open Sternotomy",
+      "authors": "Armin Sljivo, Haris Vukas, Muhamed Djedovic, Lana Lekic, Amina Tawil",
+      "publication_date": "2100",
+      "doi": "10.5455/aim.2025.33.135-139",
+      "url": "https://doi.org/10.5455/aim.2025.33.135-139",
+      "source": "Crossref / Acta Informatica Medica",
+      "abstract": "<jats:p>Background: Minimally invasive coronary artery bypass grafting (MICS CABG) via left anterior thoracotomy has emerged as a less invasive alternative to conventional open sternotomy (OPEN CABG), offering potential benefits in perioperative outcomes and complication rates. Objective. The aim of this study was to compare procedural characteristics, ventilation duration, drainage volumes, and postoperative complications between MICS CABG and OPEN CABG in a single-center cohort in Bosnia and Herzegovina. Methods. This retrospective cross-sectional study included 262 patients who underwent surgical revascularization between January 2019 and June 2023. Results. MICS CABG was associated with a shorter median procedure time (2.5 vs. 3.5 hours, p&lt;0.001) and reduced mechanical ventilation duration (11.0 vs. 14.0 hours, p&lt;0.001). Although ICU stay was similar (3.0 days, p=0.001), total hospitalization was shorter for MICS CABG (6.0 vs. 7.0 days, p&lt;0.001). Postoperative drainage was significantly lower at all measured time points (p&lt;0.05), and transfusion requirements were reduced for red blood cells (0 vs. 2 units, p&lt;0.001), fresh frozen plasma (0 vs. 2.5 units, p&lt;0.00",
+      "matched_query": "outbreak prediction invasive pest",
+      "topic": "outbreak_management",
+      "relevance_score": 3,
+      "labels": [
+        "Biological invasion"
+      ]
+    },
+    {
+      "title": "Out-of-cluster Prediction for Model Selection in Regression with Unsupervised Clustering",
+      "authors": "Masao Ueki",
+      "publication_date": "2029",
+      "doi": "10.5705/ss.202025.0466",
+      "url": "https://doi.org/10.5705/ss.202025.0466",
+      "source": "Crossref / Statistica Sinica",
+      "abstract": "",
+      "matched_query": "outbreak prediction invasive pest",
+      "topic": "outbreak_management",
+      "relevance_score": 3,
+      "labels": [
+        "Ecological modelling"
+      ]
+    },
+    {
+      "title": "Network Model Averaging Prediction for Latent Space Models by K-fold Edge Cross-Validation",
+      "authors": "Yan Zhang, Jun Liao, Xinyan Fan, Kuangnan Fang, Yuhong Yang",
+      "publication_date": "2029",
+      "doi": "10.5705/ss.202025.0266",
+      "url": "https://doi.org/10.5705/ss.202025.0266",
+      "source": "Crossref / Statistica Sinica",
+      "abstract": "",
+      "matched_query": "outbreak prediction invasive pest",
+      "topic": "outbreak_management",
+      "relevance_score": 3,
+      "labels": [
+        "Ecological modelling"
+      ]
+    },
+    {
+      "title": "Asymptotic profiles of an age-structured HIV/AIDS model with spatial heterogeneity and nonlocal dispersal",
+      "authors": "Peng Wu, Yan Li, Zerong He",
+      "publication_date": "2027-4",
+      "doi": "10.1016/j.amc.2026.130396",
+      "url": "https://doi.org/10.1016/j.amc.2026.130396",
+      "source": "Crossref / Applied Mathematics and Computation",
+      "abstract": "",
+      "matched_query": "Monochamus galloprovincialis dispersal",
+      "topic": "pine_wood_nematode",
+      "relevance_score": 3,
+      "labels": [
+        "Ecological modelling"
+      ]
+    },
+    {
+      "title": "Plant Biotechnology for Disease and Pest Resistance: A Review",
+      "authors": "Dr. Chitra Pant",
+      "publication_date": "2027-12-31",
+      "doi": "10.67914/vol1book042027/83-91",
+      "url": "https://doi.org/10.67914/vol1book042027/83-91",
+      "source": "Crossref / Research Advances in Plant Biotechnology (Volume 1)",
+      "abstract": "",
+      "matched_query": "pest eradication containment",
+      "topic": "pest_management",
+      "relevance_score": 3,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Biotechnology Approaches for Disease and Pest Resistance",
+      "authors": "Gaje Sai Kiran, Jatoth Rajender, B. Sathish",
+      "publication_date": "2027-12-31",
+      "doi": "10.67914/vol1book042027/1-12",
+      "url": "https://doi.org/10.67914/vol1book042027/1-12",
+      "source": "Crossref / Research Advances in Plant Biotechnology (Volume 1)",
+      "abstract": "",
+      "matched_query": "pest eradication containment",
+      "topic": "pest_management",
+      "relevance_score": 3,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "EXPLAINING INDONESIA'S RUBBER EXPORT VALUE: THE ROLE OF PRICE, EXCHANGE RATE, PRODUCTION, AND FDI",
+      "authors": "Rheza Reyhan Narawangsa, Raden Parianom, Muhammad Rizky Siddiq, Koh Niak Wu",
+      "publication_date": "2027-07-07",
+      "doi": "10.25105/ijca.v8i1.26589",
+      "url": "https://doi.org/10.25105/ijca.v8i1.26589",
+      "source": "OpenAlex / International Journal of Contemporary Accounting",
+      "abstract": "Natural rubber is a strategic non-oil and gas commodity for Indonesia, acting as a crucial pillar for the national trade balance and the socioeconomic livelihoods of millions of smallholder farmers. However, its export value has exhibited extreme volatility over the past three decades, creating macroeconomic vulnerabilities and threatening rural incomes. This study aims to analyse the short-term and long-term determinants of Indonesia’s natural rubber export value from 1994 to 2024. Using annual time-series data, this research evaluates four key variables: world rubber price (RSS3), Real Effective Exchange Rate (REER), domestic rubber production, and Foreign Direct Investment (FDI). The Error Correction Model (ECM) was employed to disentangle transient short-run dynamics from long-run equilibrium paths. The empirical results reveal that world rubber price (RSS3) and domestic production exert significant positive effects on export value in both the short and long term. In contrast, REER and FDI do not show statistically significant impacts. The insignificance of the exchange rate reflects price rigidities from dollar-denominated international contracts, while the limited effect of F",
+      "matched_query": "plant disease outbreak response",
+      "topic": "outbreak_management",
+      "relevance_score": 3,
+      "labels": [
+        "Ecological modelling"
+      ]
+    },
+    {
+      "title": "Biopesticide development based on strains of Metarhizium anisopliae for the biological control of white grubs [Phyllophaga sp.]",
+      "authors": "Jocelin Montes-Sierra, César Guigón-López, Edel Torres-Torres, Martín Armando Alonso-Gómez",
+      "publication_date": "2026-12-30",
+      "doi": "10.35429/jtd.2026.10.23.4.1.8",
+      "url": "https://doi.org/10.35429/jtd.2026.10.23.4.1.8",
+      "source": "OpenAlex / Revista del Desarrollo Tecnologico",
+      "abstract": "Phyllophaga sp. is a pest that causes various types of damage to crops and economic losses. One control alternative is biological control, such as the use of entomopathogenic fungi that cause infections and death in various insects of economic interest. The objective of this research was to molecularly identify three strains of the entomopathogenic fungus Metarhizium, select those with the greatest pathogenic capacity against white grubs [Phyllophaga sp.], and with viability for mass reproduction and formulation as a bioinsecticide. The three strains belong to the species M. anisopliae, with strains Ma70 and Ma2 showing greater pathogenicity. They were reproduced in vitro and in rice to determine their commercial potential. Conidia production by both strains [2–3 × 10⁸] was lower than the target production [1 × 10¹⁰]; therefore, future research should focus on increasing conidia production in solid substrates.",
+      "matched_query": "pine wood nematode management",
+      "topic": "pine_wood_nematode",
+      "relevance_score": 3,
+      "labels": [
+        "Pest management"
+      ]
+    },
+    {
+      "title": "Predicting the Distribution of Six Potentially Invasive Leaf Beetles in China.",
+      "authors": "Tian ZH, Li LL, Zhou X, Han MY, Li S",
+      "publication_date": "2026 Dec",
+      "doi": "10.1002/ece3.74715",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43122259/",
+      "source": "PubMed",
+      "abstract": "",
+      "matched_query": "species distribution model invasive pest",
+      "topic": "ecological_modelling",
+      "relevance_score": 3,
+      "labels": [
+        "Biological invasion"
+      ]
+    },
+    {
+      "title": "Identification of linalool as a floral attractant for the invasive Thrips parvispinus.",
+      "authors": "Srivastav S, Pagadala Damodaram KJ, Manoharan S, Dhayalan A, Ponnam N",
+      "publication_date": "2026 Dec",
+      "doi": "10.1002/ps.71201",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42625249/",
+      "source": "PubMed",
+      "abstract": "",
+      "matched_query": "integrated pest management invasive pest",
+      "topic": "pest_management",
+      "relevance_score": 3,
+      "labels": [
+        "Biological invasion"
+      ]
+    },
+    {
+      "title": "Phenotypic plasticity and invasion dynamics of Caulerpa species in the Mediterranean Sea: A systematic review and conceptual framework.",
+      "authors": "Özvarol Y",
+      "publication_date": "2026 Dec",
+      "doi": "10.1016/j.marpolbul.2026.120217",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42570484/",
+      "source": "PubMed",
+      "abstract": "",
+      "matched_query": "early detection rapid response invasive species",
+      "topic": "outbreak_management",
+      "relevance_score": 3,
+      "labels": [
+        "Biological invasion"
+      ]
+    },
+    {
+      "title": "Climate warming and host plant species influence the potential voltinism of the invasive fall webworm Hyphantria cunea in China.",
+      "authors": "Li HY, Wei K, Dang YQ, Wang XY",
+      "publication_date": "2026 Dec",
+      "doi": "10.1002/ps.71135",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42503647/",
+      "source": "PubMed",
+      "abstract": "",
+      "matched_query": "outbreak prediction invasive pest",
+      "topic": "outbreak_management",
+      "relevance_score": 3,
+      "labels": [
+        "Biological invasion"
+      ]
+    },
+    {
+      "title": "Investigating the Non-carcinogenic Risk and Hazard Quotient of Heavy Metals in High-traffic Districts of Tehran Metropolis, Iran",
+      "authors": ", Azam Mahdipour, Mojgan Zaeimdar, , Mohammad Sadegh Sekhavatjou",
+      "publication_date": "2121-10-1",
+      "doi": "10.32598/jaehr.9.4.1219",
+      "url": "https://doi.org/10.32598/jaehr.9.4.1219",
+      "source": "Crossref / Journal of Advances in Environmental Health Research",
+      "abstract": "<jats:p>Background: This study aimed to investigate the concentrations of heavy metals bound to airborne Particulate Matter (PM) in high-traffic districts of Tehran, Iran, and to determine the carcinogenic risk and Hazard Quotient (HQ) of these metals using a descriptive-applied method. Methods: Six indoor/outdoor stations were established in three high-traffic districts of Tehran. Each station was sampled with six replicates in winter 2018 (36 samples in total). After extracting the metals from fiberglass filters by acid digestion based on the ASTM (the American Society for Testing and Materials method), the concentrations of heavy metals were determined by an Inductively Coupled Plasma (ICP-OES) device. The human health risk was evaluated according to the US EPA (Environmental Protection Agency) standard method. The obtained data were analyzed by the Spearman correlation and Multivariate Analysis of Variance (MANOVA) in SPSS. Results: Districts 2, 3, and then 15 were the most high-traffic areas of Tehran in descending order. Average heavy metal concentrations were detected in order of Al&gt;Fe&gt;Pb&gt;Mn&gt;Cu&gt;Zn&gt;Cr&gt;As&gt;Ni&gt;Cd. Also, the heavy metals concentrations ",
+      "matched_query": "risk mapping invasive species",
+      "topic": "ecological_modelling",
+      "relevance_score": 2,
+      "labels": [
+        "Pest management"
+      ]
+    },
+    {
+      "title": "Opinion of citizens in Primary Health Care management and offered services by Local Authorities",
+      "authors": "George Pierrakos, A Goula, D Latdou, C Platis, M Sarris",
+      "publication_date": "2117-1-1",
+      "doi": "10.15556/ijsim.04.03.004",
+      "url": "https://doi.org/10.15556/ijsim.04.03.004",
+      "source": "Crossref / International Journal of Strategic Innovative Marketing",
+      "abstract": "",
+      "matched_query": "ecological modelling pest management",
+      "topic": "ecological_modelling",
+      "relevance_score": 2,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Conflict Management Research and Cross-Functional Relationships: An Integrative Review and Synthesis",
+      "authors": "Panagiotis Polychroniou, Panagiotis Trivellas, Aggelos Baxevanis",
+      "publication_date": "2116-7-4",
+      "doi": "10.15556/ijsim.03.02.004",
+      "url": "https://doi.org/10.15556/ijsim.03.02.004",
+      "source": "Crossref / International Journal of Strategic Innovative Marketing",
+      "abstract": "",
+      "matched_query": "ecological modelling pest management",
+      "topic": "ecological_modelling",
+      "relevance_score": 2,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Coccidia as biomarkers of dispersal and gene flow across the Andes: First record of the trans-Andean Isospora hyloctistum in the Atlantic Forest",
+      "authors": "Carlos Nei Ortúzar-Ferreira, Leandro Dorna-Santos, Mariana de S. Oliveira, Thiago F. Martins, Viviane M. de Lima",
+      "publication_date": "2027-4",
+      "doi": "10.1016/j.parint.2026.103414",
+      "url": "https://doi.org/10.1016/j.parint.2026.103414",
+      "source": "Crossref / Parasitology International",
+      "abstract": "",
+      "matched_query": "Monochamus galloprovincialis dispersal",
+      "topic": "pine_wood_nematode",
+      "relevance_score": 2,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Soil aggregates as islands: cluster sizes critically shape microbial biodiversity and community assembly",
+      "authors": "Nicholas Medina",
+      "publication_date": "2026-12-02",
+      "doi": "10.64898/2026.11.30.769937",
+      "url": "https://doi.org/10.64898/2026.11.30.769937",
+      "source": "OpenAlex / bioRxiv (Cold Spring Harbor Laboratory)",
+      "abstract": "Soils hold over half of Earth's biodiversity, yet how so many microbes coexist in soil remains unclear. Soil aggregates may serve as habitat island patches, where island biogeography predicts richness tracking surface area, while metacommunity theory may explain how many small, separated patches help maintain diversity. Here, in a neotropical coffee agroforest, 1) microbial species richness increased with soil aggregate surface area, but was distributed more evenly than soil mass, 2) fungal but not bacterial assembly shifted with size, with increasing dispersal limitation over drift, contrasting assumptions of stronger determinism or selection, and 3) phylum-level drift and dispersal limitation crossed at 125-500 um near the typical 250 um micro-/macro-aggregate boundary, suggesting that intermediate aggregates may serve as 'critical clusters' within soil aggregate hierarchies. Results help extend aggregate hierarchy and island biogeography theories into soil microhabitats, supporting soil structure benefits to agricultural biodiversity.",
+      "matched_query": "pine wood nematode management",
+      "topic": "pine_wood_nematode",
+      "relevance_score": 2,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Trace Element Contamination in Commonly Consumed Dried Fish From Major Wholesale Markets of Dhaka, Bangladesh: A Deterministic Screening-Level Human Health Risk Assessment.",
+      "authors": "Hasan MS, Islam MR, Rahman MA, Fardous Z, Alam MK",
+      "publication_date": "2026 Nov 30",
+      "doi": "10.1007/s12011-026-05397-8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108299/",
+      "source": "PubMed",
+      "abstract": "",
+      "matched_query": "plant disease management surveillance",
+      "topic": "pest_management",
+      "relevance_score": 2,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Ecological and Evolutionary Insights Into Fungal Pathogens and Their Management Across Plant and Animal Kingdoms.",
+      "authors": "Folorunso TR, Lamka GF, Paez AM, Silva GAA, Eckhardt LG",
+      "publication_date": "2026 Dec",
+      "doi": "10.1002/ece3.74845",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121986/",
+      "source": "PubMed",
+      "abstract": "",
+      "matched_query": "plant disease management surveillance",
+      "topic": "pest_management",
+      "relevance_score": 2,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Effect of Drought Stress, Soil Salinity, P. indica, and MWCNs on Biodegradation of Diesel Oil in the Pb- and Cd-Polluted Soil Under Cultivation of Triticale Plant",
+      "authors": ", Amir Hossein Baghaie",
+      "publication_date": "2121-10-1",
+      "doi": "10.32598/jaehr.9.4.1232",
+      "url": "https://doi.org/10.32598/jaehr.9.4.1232",
+      "source": "Crossref / Journal of Advances in Environmental Health Research",
+      "abstract": "<jats:p>Background: Today, soil pollution with heavy metals and petroleum compounds is one of the main environmental problems. This research was done to investigate the effect of drought stress, soil salinity, Piriformospora indica (P. indica), and MWCNs on biodegradation of diesel oil in the soil that contaminated with Pb and Cd under cultivation of triticale plant. Methods: Treatments consisted of applying MWCNs (2% [W/W]) in the Pb- and Cd-polluted soil that was simultaneously polluted with diesel oil (0, 5, and 10% [W/W]), and the plants used in this study were inoculated with P. indica. After 70 days, plants were harvested, and plant and soil Cd were measured using AAS (atomic absorption spectrometry). In addition, the degradation percentage of diesel oil in soil was determined. Results: Soil application of MWCNs at the rate of 2% (W/W) significantly increased the biodegradation of diesel oil in the soil in the drought and salinity (6 dS/m) stress by 11.3% and 15.6%, respectively. In addition, plant inoculation with P. indica significantly increased the biodegradation of diesel oil in the soil by 12.3%. For salinity (6 dS/m) and drought stress, it was increased by 8.3% and 9.4",
+      "matched_query": "plant disease management surveillance",
+      "topic": "pest_management",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Are the mosquito and vector control programs economic effective?",
+      "authors": "Lambros Tsourgiannis, Despoina Chatzipanagiotou",
+      "publication_date": "2117-1-1",
+      "doi": "10.15556/ijsim.04.03.002",
+      "url": "https://doi.org/10.15556/ijsim.04.03.002",
+      "source": "Crossref / International Journal of Strategic Innovative Marketing",
+      "abstract": "",
+      "matched_query": "biological control invasive pest",
+      "topic": "pest_management",
+      "relevance_score": 0,
+      "labels": [
+        "Pest management"
+      ]
+    },
+    {
+      "title": "Approaching Reading Clubs from a historical and sociological perspective",
+      "authors": "Georgios Bikos, Panagiota Papadimitriou",
+      "publication_date": "2115-12-30",
+      "doi": "10.15556/ijiim.02.02.004",
+      "url": "https://doi.org/10.15556/ijiim.02.02.004",
+      "source": "Crossref / International Journal on Integrated Information Management",
+      "abstract": "",
+      "matched_query": "ecological modelling pest management",
+      "topic": "ecological_modelling",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Library anxiety among undergraduate students in Greece",
+      "authors": "Konstantinos-Anastasios Doris, Paraskevi-Anna Provata, Eftichia Vraimaki",
+      "publication_date": "2115-12-30",
+      "doi": "10.15556/ijiim.02.02.003",
+      "url": "https://doi.org/10.15556/ijiim.02.02.003",
+      "source": "Crossref / International Journal on Integrated Information Management",
+      "abstract": "",
+      "matched_query": "ecological modelling pest management",
+      "topic": "ecological_modelling",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Individual and contextual variables affecting entrepreneurship, innovation and application of new technologies in Greece. Case study from the Greek tourism and transport sector",
+      "authors": "Vicky Katsoni, Alexandros Sahinidis",
+      "publication_date": "2115-12-30",
+      "doi": "10.15556/ijiim.02.02.002",
+      "url": "https://doi.org/10.15556/ijiim.02.02.002",
+      "source": "Crossref / International Journal on Integrated Information Management",
+      "abstract": "",
+      "matched_query": "individual-based model invasive pest",
+      "topic": "ecological_modelling",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Theory of Planned Behaviour: the Intention-Behaviour Relationship and the Perceived Behavioural Control (PBC) Relationship with Intention and Behaviour",
+      "authors": "Stavros Kiriakidis",
+      "publication_date": "2115-10-1",
+      "doi": "10.15556/ijsim.02.03.004",
+      "url": "https://doi.org/10.15556/ijsim.02.03.004",
+      "source": "Crossref / International Journal of Strategic Innovative Marketing",
+      "abstract": "",
+      "matched_query": "biological control invasive pest",
+      "topic": "pest_management",
+      "relevance_score": 0,
+      "labels": [
+        "Pest management"
+      ]
+    },
+    {
+      "title": "Social Network Sites’ usage among Greek students in Western Macedonia",
+      "authors": "I. Antoniadis, I. Koukoulis, P. Serdaris",
+      "publication_date": "2115-10-1",
+      "doi": "10.15556/ijsim.02.03.005",
+      "url": "https://doi.org/10.15556/ijsim.02.03.005",
+      "source": "Crossref / International Journal of Strategic Innovative Marketing",
+      "abstract": "",
+      "matched_query": "surveillance network optimization pest",
+      "topic": "outbreak_management",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Different or alike? Comparing computer-based and paper-based card sorting",
+      "authors": "Greve Goetz",
+      "publication_date": "2114-12-10",
+      "doi": "10.15556/ijsim.01.01.003",
+      "url": "https://doi.org/10.15556/ijsim.01.01.003",
+      "source": "Crossref / International Journal of Strategic Innovative Marketing",
+      "abstract": "",
+      "matched_query": "individual-based model invasive pest",
+      "topic": "ecological_modelling",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "WEB-BASED COLLABORATIVE LEARNING AND KNOWLEDGE SHARING IN INFORMAL BUSINESS NETWORKS",
+      "authors": "George Stalidis, Costis Papadimitrakopoulos, Theocharis Tsakiris",
+      "publication_date": "2114-12-10",
+      "doi": "10.15556/ijiim.01.02.002",
+      "url": "https://doi.org/10.15556/ijiim.01.02.002",
+      "source": "Crossref / International Journal on Integrated Information Management",
+      "abstract": "",
+      "matched_query": "individual-based model invasive pest",
+      "topic": "ecological_modelling",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Description of Eocader major n. sp. of Phatnomatini, with brief bionomic and taxonomic commentaries of other South American species of the tribe and of Stenocader (Cantacaderinae: Carldrakeanini) (Heteroptera: Tingidae)",
+      "authors": "Diego Carpintero, Sebastián De Biase",
+      "publication_date": "2108",
+      "doi": "10.22179/revmacn.20.484",
+      "url": "https://doi.org/10.22179/revmacn.20.484",
+      "source": "Crossref / Revista del Museo Argentino de Ciencias Naturales",
+      "abstract": "",
+      "matched_query": "species distribution model invasive pest",
+      "topic": "ecological_modelling",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Geographical distribution of Corydoras micracanthus Regan 1912 (Siluriformes: Callichthyidae), with comments on its behavior and type locality.",
+      "authors": "Felipe Alonso, Guillermo Terán, Pablo Calviño, Gastón Aguilera, Juan Marcos Mirande",
+      "publication_date": "2108",
+      "doi": "10.22179/revmacn.20.482",
+      "url": "https://doi.org/10.22179/revmacn.20.482",
+      "source": "Crossref / Revista del Museo Argentino de Ciencias Naturales",
+      "abstract": "",
+      "matched_query": "species distribution model invasive pest",
+      "topic": "ecological_modelling",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Efficac of Some Plant Extracts on Lucilia Sericata (Meigen) (Diptera: Calliphoridae)",
+      "authors": "کارولين بيستيو, احمد دانو.",
+      "publication_date": "2107-12-12",
+      "doi": "10.21608/eajbsf.2017.145562",
+      "url": "https://doi.org/10.21608/eajbsf.2017.145562",
+      "source": "Crossref / Egyptian Academic Journal of Biological Sciences, F. Toxicology &amp; Pest Control",
+      "abstract": "",
+      "matched_query": "biological control invasive pest",
+      "topic": "pest_management",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Comparison of Locus of Control Behaviour Scores in Normal and Individuals with stuttering – A new way to Approach Stuttering Disorder for Speech – Language Pathologists",
+      "authors": "Sachin B. Kumbhar, Dipti Gupta",
+      "publication_date": "2106-6-20",
+      "doi": "10.21276/ijchmr.2016.2.2.07",
+      "url": "https://doi.org/10.21276/ijchmr.2016.2.2.07",
+      "source": "Crossref / International Journal Of Community Health And Medical Research",
+      "abstract": "",
+      "matched_query": "biological control invasive pest",
+      "topic": "pest_management",
+      "relevance_score": 0,
+      "labels": [
+        "Pest management"
+      ]
+    },
+    {
+      "title": "Giant Cells in Health and Disease-A Review",
+      "authors": "Sonal Gupta",
+      "publication_date": "2106-6-20",
+      "doi": "10.21276/ijchmr.2016.2.2.10",
+      "url": "https://doi.org/10.21276/ijchmr.2016.2.2.10",
+      "source": "Crossref / International Journal Of Community Health And Medical Research",
+      "abstract": "",
+      "matched_query": "plant disease outbreak response",
+      "topic": "outbreak_management",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Investigation on Velocity Response and Energy Saving Performance of Water Hydraulic Systems Without Using Servo Valve",
+      "authors": "Pha N Pham, Kazuhisa Ito, Shigeru Ikeo",
+      "publication_date": "2103-9-9",
+      "doi": "10.3384/ecp1392a41",
+      "url": "https://doi.org/10.3384/ecp1392a41",
+      "source": "Crossref / Linköping Electronic Conference Proceedings",
+      "abstract": "",
+      "matched_query": "plant disease outbreak response",
+      "topic": "outbreak_management",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Market Failure or Government Failure? A Response to Jaworski",
+      "authors": "Joseph Heath",
+      "publication_date": "2103-3-10",
+      "doi": "10.12747/bejr2013.01.08",
+      "url": "https://doi.org/10.12747/bejr2013.01.08",
+      "source": "Crossref / Business Ethics Journal Review",
+      "abstract": "",
+      "matched_query": "early detection rapid response invasive species",
+      "topic": "outbreak_management",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Optimization of extraction procedure of Tongmai granules by orthogonal design with pharmacodynamic index",
+      "authors": "JIA Xiaobin",
+      "publication_date": "2100-1-15",
+      "doi": "10.4268/cjcmm20110214",
+      "url": "https://doi.org/10.4268/cjcmm20110214",
+      "source": "Crossref / China Journal of Chinese Materia Medica",
+      "abstract": "",
+      "matched_query": "surveillance network optimization pest",
+      "topic": "outbreak_management",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "« Technopolice », un fétiche pour la convergence des luttes",
+      "authors": "David Forest",
+      "publication_date": "2029",
+      "doi": "10.4000/177pp",
+      "url": "https://doi.org/10.4000/177pp",
+      "source": "Crossref / Quaderni",
+      "abstract": "",
+      "matched_query": "Bursaphelenchus xylophilus surveillance",
+      "topic": "pine_wood_nematode",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Could pre-dispersal seed predation by parakeets be a potential limitation for regeneration of aroeira (Myracrodruon urundeuva) in Caatinga?",
+      "authors": "Antonio Christian de Andrade, Kim R. McConkey",
+      "publication_date": "2027-3",
+      "doi": "10.1016/j.jaridenv.2026.105791",
+      "url": "https://doi.org/10.1016/j.jaridenv.2026.105791",
+      "source": "Crossref / Journal of Arid Environments",
+      "abstract": "",
+      "matched_query": "Monochamus galloprovincialis dispersal",
+      "topic": "pine_wood_nematode",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "At the End of the World: A Transdisciplinary Approach to the Apocalyptic Imaginary in the Past and Present",
+      "authors": "Jayne Svenungsson, Aaron James Goldman, David Dunér, Johannes Stripple",
+      "publication_date": "2027-11-30",
+      "doi": "10.1515/9783112236635",
+      "url": "https://doi.org/10.1515/9783112236635",
+      "source": "OpenAlex / De Gruyter eBooks",
+      "abstract": "At the End of the World offers a multifaceted effort to unfurl the biblical apocalyptic imaginary as it has played out in Western history. By troubling disciplinary boundaries, it unites leading voices to interrogate continuities between apocalyptic motifs of the past and present, thereby providing unique tools for critically understanding the shapes that apocalypse and apocalypticism take in today’s cultural, social, and political spheres.",
+      "matched_query": "risk mapping invasive species",
+      "topic": "ecological_modelling",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Extraction and purification, pharmacological effects, and product development of oridonin: a review",
+      "authors": "Mingfang Gao, Xin Liao, Meng Li, Yezi Ma, Longzhu Yang",
+      "publication_date": "2027-10-08",
+      "doi": "10.25135/rnp.2606.3965",
+      "url": "https://doi.org/10.25135/rnp.2606.3965",
+      "source": "OpenAlex / Records of Natural Products",
+      "abstract": "Isodon rubescens (I. rubescens), a plant of the family Lamiaceae, is the dried aerial part of I. rubescens (Hemsl.) Hara. It has the effects of clearing heat and detoxifying, relieving pain, promoting blood circulation, and reducing swelling. As a highly valued traditional Chinese medicine, it contains a variety of chemical components. Among them, oridonin (ORI) exhibits antibacterial, anti-inflammatory, and anticancer properties, garnering significant attention in pharmacological research. Furthermore, ORI serves as a crucial quality control marker for I. rubescens. It can exert biological effects on the nervous, cardiovascular, and visceral organ systems via multiple signaling pathways, thereby conferring potential therapeutic value for related diseases. To improve the efficacy and safety of its applications and ensure that the isolated monomer compounds exhibit high purity and favorable stability, the extraction and purification processes have been optimized. Synthetic ORI-derived products exhibit anti-inflammatory and antibacterial activities, which are widely used as dietary supplements and functional beverages in daily life. Therefore, this paper reviews the source, extractio",
+      "matched_query": "early detection rapid response invasive species",
+      "topic": "outbreak_management",
+      "relevance_score": 0,
+      "labels": [
+        "Pest management"
+      ]
+    },
+    {
+      "title": "Evolution of Food Science: Bridging Tradition and Innovation",
+      "authors": "Ranjana Chand, Shubham Kaintura",
+      "publication_date": "2027-07-27",
+      "doi": "10.52403/ijrr.20260755",
+      "url": "https://doi.org/10.52403/ijrr.20260755",
+      "source": "OpenAlex / International Journal of Research and Review",
+      "abstract": "Food science has evolved from indigenous culinary wisdom and ancient preservation methods into a complex interdisciplinary field that integrates modern technological advancements, systems biology, and data analytics. This transformation reflects a continuous interplay between traditional knowledge systems and cutting-edge scientific innovation aimed at addressing contemporary global challenges including nutrition security, public health, and environmental sustainability. This chapter comprehensively examines the historical foundations of food science, its scientific milestones, and contemporary innovations such as biotechnology, nanotechnology, and personalized nutrition. Further, it highlights integrative approaches that meld traditional practices with novel technologies, supported by illustrative case studies. Ethical considerations surrounding intellectual property and cultural stewardship are discussed alongside future directions emphasizing systems thinking, resilience, and equity. This synthesis articulates a pathway toward sustainable, ethical, and health-promoting food systems at the nexus of tradition and innovation. Keywords: food science, traditional knowledge, food inno",
+      "matched_query": "ecological modelling pest management",
+      "topic": "ecological_modelling",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Assessment of Pump- Based Drinking Water Quality Compliance with World Health Organization Standards in Central Gondar, Ethiopia.",
+      "authors": "Workneh Ayall Negash",
+      "publication_date": "2027-06-30",
+      "doi": "10.52293/wes.1206.1112",
+      "url": "https://doi.org/10.52293/wes.1206.1112",
+      "source": "OpenAlex / Water and Environmental Sustainability",
+      "abstract": "Access to quality water is critical for public health; however, Ethiopia is grappling with challenges stemming from inadequate infrastructure and limited resources. This study evaluated the quality of drinking water sourced from large and medium-sized pump-based systems in Central Gondar, comparing the findings against WHO water quality standards. Employing an explanatory mixed methods research design, 415 respondents were selected through systematic sampling. Data were gathered through surveys, focus groups, and key informant interviews, alongside experimental analyses conducted at sample sites. The results indicated a low level of satisfaction with drinking water quality, with only 1.3% of householders reporting very high satisfaction and 18% expressing satisfaction. Regarding water treatment, a mere 0.26% of households were very satisfied, while 53% voiced dissatisfaction, underscoring concerns about the effectiveness of treatment methods. Additionally, approximately 55% of respondents rarely observed changes in water quality due to seasonal variations, reflecting a limited understanding of safety testing protocols. Interestingly, 33.3% of respondents rated the WHO standards for",
+      "matched_query": "plant disease outbreak response",
+      "topic": "outbreak_management",
+      "relevance_score": 0,
+      "labels": [
+        "Surveillance"
+      ]
+    },
+    {
+      "title": "The Western Pacific cat’s paw oyster Talonostrea talonata (Ostreidae) colonizes the Pacific coast of Panama",
+      "authors": "M. Isabel Cordón-Krumme, Carmen Schlöder, James T. Carlton, Luis De Gracia-Núñez, Mark E. Torchin",
+      "publication_date": "2027-06-07",
+      "doi": "10.3391/mbi.2027.18.26-020",
+      "url": "https://doi.org/10.3391/mbi.2027.18.26-020",
+      "source": "OpenAlex / Management of Biological Invasions",
+      "abstract": "During retrieval of settlement panels in April 2025 on the Pacific coast of Panama, several oyster specimens were collected following an atypical settlement event. Mitochondrial cytochrome c oxidase subunit I (COI) sequencing and morphological analysis of four samples confirmed their identity as the Western Pacific species Talonostrea talonata, representing the first record of this non-native species in Panama. The Panamanian specimens clustered with reference sequences from native populations in China and with introduced populations in Peru, Brazil and Argentina. Newly recruited oysters were again observed in February 2026, suggesting probable establishment of this oyster in Panama. The occurrence of T. talonata in a major maritime hub in Central America likely reflects expansion within the Tropical Eastern Pacific (TEP), potentially mediated by shipping activities, and portends likely further spreading throughout the TEP.",
+      "matched_query": "early detection rapid response invasive species",
+      "topic": "outbreak_management",
+      "relevance_score": 0,
+      "labels": [
+        "Biological invasion"
+      ]
+    },
+    {
+      "title": "Genotypic variation in growth, bulb traits, yield, and bolting response among onion cultivars",
+      "authors": "Tehseen Ali Jilani",
+      "publication_date": "2027-03-10",
+      "doi": "10.19045/bspab.2027.160002",
+      "url": "https://doi.org/10.19045/bspab.2027.160002",
+      "source": "OpenAlex / Pure and Applied Biology",
+      "abstract": "Limited local evidence on onion cultivar adaptation and yield-related traits in semi-arid environments motivated this comparative evaluation.A field experiment was conducted during the Rabi season of 2025 at the Horticulture Research Area, Gomal University, Dera Ismail Khan, Khyber Pakhtunkhwa, Pakistan, to evaluate variation among seven onion cultivars for vegetative growth, bulb development, survival, bolting and yield. Phulkara, Shah Alam, Red Nasik, Desi, Faisalabad Early, Swat-1 and Dark Red were tested in a randomized complete block design with three replications. Cultivar effects were evident for growth, bulb traits, survival and yield, while individual bolting means were not reliably separated. Red Nasik produced the highest means for plant height (51.11 cm), leaf length (41.47 cm), leaves per plant (8.70), bulbs per plot (145.67),bulb weight (149.32 g), bulb diameter (7.39 cm), bulb survival (97.11%) and yield (8.59 t ha⁻¹). Dark Red produced a statistically comparable yield (7.91 t ha⁻¹), maintained high bulb survival and showed no observed bolting. Pearson correlation analysis further indicated that yield was strongly associated with bulb diameter (r = 0.90), bulb weight",
+      "matched_query": "ecological modelling pest management",
+      "topic": "ecological_modelling",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Autonomic nervous system as a key modulator in stress-related inflammatory bowel disease: Mechanisms and therapeutic implications",
+      "authors": "Xin-Xin Hu, Xue-ping ZHANG, Cheng-Xiang Wang, Rui-Rong Yang, Li-Xin Ma",
+      "publication_date": "2027-01-14",
+      "doi": "10.3748/wjg.123982",
+      "url": "https://doi.org/10.3748/wjg.123982",
+      "source": "OpenAlex / World Journal of Gastroenterology",
+      "abstract": "Inflammatory bowel disease (IBD) is a chronic inflammatory intestinal disorder affecting more than 7 million people worldwide, with a growing global burden. Psychological stress may aggravate intestinal inflammation by disrupting autonomic nervous system (ANS) balance. This review considers the contribution of the ANS to stress-related IBD. Sympathetic and vagal pathways can exert distinct effects on intestinal barrier integrity, immune responses, and inflammatory activity through neurotransmitters and neuroimmune signaling. We also explore ANS-targeted therapies, such as β-blockers and vagus nerve stimulation, as potential precision interventions for IBD.",
+      "matched_query": "risk mapping invasive species",
+      "topic": "ecological_modelling",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Dietary Isoflavonoids and Brain Tumors: Unlocking Neuroprotective Potential, Molecular Mechanisms, and Novel Therapeutic Avenues in Neuro-Oncology",
+      "authors": "Mohsen Akbaribazm",
+      "publication_date": "2027-01-01",
+      "doi": "10.5530/phrev.20270006",
+      "url": "https://doi.org/10.5530/phrev.20270006",
+      "source": "OpenAlex / Pharmacognosy Reviews/Bioinformatics Trends/Pharmacognosy review",
+      "abstract": "Brain tumours, particularly Glioblastoma (GBM), remain among the most aggressive malignancies because of profound molecular heterogeneity, Blood-Brain Barrier (BBB)-restricted drug delivery, therapeutic resistance, and an immunosuppressive tumour microenvironment. Naturally occurring dietary isoflavonoids, including genistein, daidzein, biochanin A, formononetin, glycitein, and the metabolite equol, have emerged as promising multitarget phytochemicals with potential applications in neuro-oncology. This review comprehensively summarises current evidence regarding the molecular mechanisms, pharmacokinetic characteristics, preclinical efficacy, translational advances, and emerging therapeutic applications of dietary isoflavonoids in brain tumour prevention and treatment, with particular emphasis on glioblastoma. A narrative literature review was conducted using PubMed, Scopus, Embase, and Web of Science to identify English-language studies published between 2000 and 2025. Experimental investigations, clinical studies, systematic reviews, and relevant regulatory reports were critically evaluated. Evidence was synthesised to examine BBB transport, epigenetic regulation, oxidative stress",
+      "matched_query": "plant disease management surveillance",
+      "topic": "pest_management",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Comprehensive Review of IoT-based Smart Agriculture: Technologies, Applications and Barriers",
+      "authors": "Tesfaye Adisu Tarekegn, Ashenafi Bekele Gutema, Taye Girma Debelee",
+      "publication_date": "2027-01-01",
+      "doi": "10.54216/jisiot.190105",
+      "url": "https://doi.org/10.54216/jisiot.190105",
+      "source": "OpenAlex / Journal of Intelligent Systems and Internet of Things",
+      "abstract": "The integration of Internet of Things (IoT) into agriculture is increasingly transforming conventional farming practices into intelligent, connected, and data-driven systems, offering opportunities to enhance productivity, and resource-use-efficiency and promote sustainable food security. This study presents a comprehensive systematic literature review of IoT-based smart agriculture, following the Preferred Reporting Items for Systematic Review and Meta-Analysis (PRISMA 2020) framework. A total of 203 peer-reviewed publications between 2020-2024 were systematically reviewed to examine three interconnected dimensions; IoT technologies, agricultural applications, and implementation barriers. The technological analysis covers sensing technologies, embedded controllers, commu-nication protocols, and computing architectures with particular attention to programmable logic controllers (PLCs), ESP32, microcontrollers, and Raspberry Pi platforms, wireless sensor networks, long range wide area network (LoRaWAN), NB-IoT, Zigbee, and cloud, edge, and hybrid computing architectures in supporting data processing, intelligent analytics, and real-time decision-making approaches. Practical applicat",
+      "matched_query": "pest outbreak management",
+      "topic": "outbreak_management",
+      "relevance_score": 0,
+      "labels": [
+        "Pest management"
+      ]
+    },
+    {
+      "title": "Regulatory Provisions for Introducing Phytopharmaceutical Drugs in Indian Market",
+      "authors": "Anshita Anshita, Anshu Dalal, Gobind Yadav, Arun Nanda",
+      "publication_date": "2027-01-01",
+      "doi": "10.5530/phrev.20270080",
+      "url": "https://doi.org/10.5530/phrev.20270080",
+      "source": "OpenAlex / Pharmacognosy Reviews/Bioinformatics Trends/Pharmacognosy review",
+      "abstract": "Plants have been recognized as a very useful and important source of drugs, since time immemorial. However, in the present day, context, usefulness of plants has been questioned, on the grounds of quality control, lack of clinical trials, etc. Historically, plant drugs listed in \"Official books\" under \"Schedule I\" of the Drugs and Cosmetics Act, 1940, were accepted for marketing in India, without any need for clinical trials. However, such drugs, although marketed in India, could not be marketed as \"drugs\" in countries like USA, EU, Japan, China, etc., wherein these drugs failed to meet the same standards of quality, consistency and clinical evidence, as chemical drugs. Thus, several Indian \"drugs\" were introduced in US market as \"dietary supplements\". This article discusses the concept of \"phytopharmaceuticals\", as introduced by amendment in the Indian Act, in 2015. The legal provisions related to Ayurvedic, Siddha and Unani drugs, in India, are traced out. Recent developments in Indian act, pertaining to phytopharmaceuticals, have been traced out, and compared with those in other countries, such as USA, EU, Japan, China, etc. The recent amendments in Indian act have paved the way",
+      "matched_query": "plant disease outbreak response",
+      "topic": "outbreak_management",
+      "relevance_score": 0,
+      "labels": [
+        "Pest management"
+      ]
+    },
+    {
+      "title": "Innovations and Research in Science and Technology Volume IV",
+      "authors": "Surendra S. Kadam, Dr. Sandip V. Patil, Dr. Pratap Gore, Lt. Dr. T Jagan, Sandip V Patil, Pratap Laxman Gore, Lt. Dr. T Jagan",
+      "publication_date": "2026-12-31",
+      "doi": "10.5281/zenodo.18162935",
+      "url": "https://doi.org/10.5281/zenodo.18162935",
+      "source": "OpenAlex / Zenodo (CERN European Organization for Nuclear Research)",
+      "abstract": "",
+      "matched_query": "individual-based model invasive pest",
+      "topic": "ecological_modelling",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Research and Reviews in Botany and Zoology",
+      "authors": "M. S. Kadam, Dr. Abhijit Sahasrabudhe, Ms. Pooja Melavanki, Dr. Tankala Sreelakshmi, Abhijit Sahasrabudhe, Pooja Melavanki, Tankala Sreelakshmi",
+      "publication_date": "2026-12-31",
+      "doi": "10.5281/zenodo.18161194",
+      "url": "https://doi.org/10.5281/zenodo.18161194",
+      "source": "OpenAlex / Zenodo (CERN European Organization for Nuclear Research)",
+      "abstract": "",
+      "matched_query": "agent-based model pest spread",
+      "topic": "ecological_modelling",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Morphological and physiological responses to water stress and potassium nutrition in Eucalyptus grandis Hill Ex Maiden seedlings",
+      "authors": "LA Urriola, PL Fernández, Ana María Lupi",
+      "publication_date": "2026-12-31",
+      "doi": "10.3832/ifor4968-019",
+      "url": "https://doi.org/10.3832/ifor4968-019",
+      "source": "OpenAlex / iForest - Biogeosciences and Forestry",
+      "abstract": "In this study, the response of Eucalyptus grandis seedlings to varied water availability and potassium fertilization in coarse-textured soil was investigated. The experiment took place in a greenhouse in Buenos Aires, Argentina, over 56 days, with 15 replicates for each treatment. We maintained pots in the non-water-limited group at field capacity (FC), while those in the water-restricted group were maintained at 40% FC. Each water regime received one of three potassium levels (K1, K2, and K3). We measured plant height and root-collar diameter periodically. At the end of the experiment, biomass allocation among plant parts was quantified. We also evaluated physiological traits by measuring stomatal conductance and relative water content (RWC). The results show that potassium fertilization did not improve seedling performance under water stress or enhance growth in well-watered seedlings. Water restriction was the main limiting factor. Keeping soil moisture at 40% of FC reduced height growth, root-collar diameter, biomass, and leaf area. It also negatively affected physiological traits such as stomatal conductance and RWC, but did not cause seedling mortality.",
+      "matched_query": "forest pest management outbreak",
+      "topic": "pest_management",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Research and Reviews in Agriculture, Horticulture and Animal Husbandry",
+      "authors": "Narender Mohan, Dr. Anuj Kumar, Dr. Pooja Verma, Dr. Brijesh Kumar, Anuj Kumar, Pooja Verma, Brijesh Kumar",
+      "publication_date": "2026-12-30",
+      "doi": "10.5281/zenodo.18112651",
+      "url": "https://doi.org/10.5281/zenodo.18112651",
+      "source": "OpenAlex / Zenodo (CERN European Organization for Nuclear Research)",
+      "abstract": "",
+      "matched_query": "individual-based model invasive pest",
+      "topic": "ecological_modelling",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Phytochemical profile and pharmacological applications of Silybum marianum (L.)",
+      "authors": "Maria-Larisa Ardelean (căs.Rusu), Romeo Teodor Cristina, Mihai Folescu, Флорин Муселин, Alexandru O. Doma",
+      "publication_date": "2026-12-30",
+      "doi": "10.59463/rjvs.2025.4.26",
+      "url": "https://doi.org/10.59463/rjvs.2025.4.26",
+      "source": "OpenAlex / Romanian Journal of Veterinary Sciences",
+      "abstract": "Silybum marianum L., a member of the Asteraceae family, is one of the most valuable medicinal plants, highly regarded for its abundance of bioactive compounds and diverse pharmacological applications. Native to the Mediterranean region, the species has spread globally, demonstrating remarkable ecological adaptability and resistance to unfavourable pedoclimatic conditions. The main phytochemical constituent, silymarin, is a complex of flavonolignans predominantly silibinin, isosilibinin, silychristin, and silydianin, which exhibit potent antioxidant, anti-inflammatory, and hepatoprotective properties. In addition to these compounds, the plant contains phenolic acids, flavonoids, unsaturated fatty acids, proteins, and fibres, all contributing to its high therapeutic and nutritional value. Silymarin acts by stabilising hepatocyte membranes, inhibiting toxin penetration, and stimulating cellular regeneration, while also exhibiting antidiabetic effects through enhanced insulin sensitivity and antitumoral activity via the induction of malignant cell apoptosis. Recent advances in modern extraction techniques and nanotechnological formulations have significantly improved the bioavailabilit",
+      "matched_query": "agent-based model pest spread",
+      "topic": "ecological_modelling",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Molecular characterization and phylogenetic analysis of Pectobacterium carotovorum causing potato soft rot in the foothills of the western Himalayas, Pakistan",
+      "authors": "Naseeb Ullah, Ud-Din Aziz, Sajid Ul Ghafoor, Irfan Ullah, Muhammad Haris",
+      "publication_date": "2026-12-01",
+      "doi": "10.30848/pjb2027-5(9)",
+      "url": "https://doi.org/10.30848/pjb2027-5(9)",
+      "source": "OpenAlex / Pakistan Journal of Botany",
+      "abstract": "Soft rot is a devastating disease that poses a significant threat to potato (Solanum tuberosum L.) production globally and within Pakistan. This study aimed to identify and molecularly characterize the bacterial pathogens associated with soft rot in the sub-temperate regions of the western Himalayas, specifically in District Mansehra, Pakistan. Symptomatic leaf and tuber samples were collected from ten distinct locations, and pathogenic bacteria were isolated and purified. Pathogenicity was confirmed through Koch's postulates, demonstrating characteristic tissue maceration and vascular collapse. Molecular identification was conducted using a hierarchical PCR approach: genus-level confirmation was achieved using Pectobacterium-specific primers (Pcar1-F/R), which yielded a diagnostic 1190 bp amplicon, while species-level identification was performed using Pectobacterium carotovorum-specific primers (Pcc3-F/R), resulting in a 177 bp product. To further resolve the taxonomic position, the 16S rRNA gene (~1500 bp) was amplified and sequenced for representative isolates. BLASTn analysis revealed high sequence identity (99.54% to 100%) with global P. carotovorum strains. Phylogenetic reco",
+      "matched_query": "pest eradication containment",
+      "topic": "pest_management",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Fundamentals of Ecology: A Textbook for B.Sc. Students",
+      "authors": "Creospotedutech media",
+      "publication_date": "2026-12-01",
+      "doi": "10.5281/zenodo.24703866",
+      "url": "https://doi.org/10.5281/zenodo.24703866",
+      "source": "OpenAlex / Zenodo (CERN European Organization for Nuclear Research)",
+      "abstract": "",
+      "matched_query": "pine wilt disease outbreak management",
+      "topic": "pine_wood_nematode",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Flavescence dorée-induced biochemical responses in 'Sangiovese' grapevine, the flagship cultivar of Tuscany (Central Italy).",
+      "authors": "Carli M, Pisuttu C, Cotrozzi L, Lorenzini G, Pellegrini E",
+      "publication_date": "2026 Nov 30",
+      "doi": "10.1094/PDIS-08-26-1709-RE",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114887/",
+      "source": "PubMed",
+      "abstract": "",
+      "matched_query": "plant disease outbreak response",
+      "topic": "outbreak_management",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Effects of storage temperature and duration on fitness of Anastatus orientalis (Hymenoptera: Eupelmidae), a dominant egg parasitoid of Lycorma delicatula (Hemiptera: Fulgoridae).",
+      "authors": "Bao K, Han M, Liao Y, Zhuang Y, Wang X",
+      "publication_date": "2026 Dec 1",
+      "doi": "10.1002/ps.71548",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120675/",
+      "source": "PubMed",
+      "abstract": "",
+      "matched_query": "biological control invasive pest",
+      "topic": "pest_management",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Impact of climate change on Chinese medicinal plants and adaptation strategies.",
+      "authors": "Yuan W, Gu M, Liu D, Liu Q, Sun Q",
+      "publication_date": "2026 Dec",
+      "doi": "10.1016/j.plantsci.2026.113468",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42772462/",
+      "source": "PubMed",
+      "abstract": "",
+      "matched_query": "ecological modelling pest management",
+      "topic": "ecological_modelling",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Predicting outcomes and ecosystem impacts of classical weed biocontrol.",
+      "authors": "Paynter Q, Bownes A, Groenteman R, Peterson PG",
+      "publication_date": "2026 Dec",
+      "doi": "10.1016/j.cois.2026.101597",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42532210/",
+      "source": "PubMed",
+      "abstract": "",
+      "matched_query": "ecological modelling pest management",
+      "topic": "ecological_modelling",
+      "relevance_score": 0,
+      "labels": [
+        "Pest management"
+      ]
+    },
+    {
+      "title": "Genome-wide identification and functional analysis of the bZIP gene family in Mikania micrantha.",
+      "authors": "Zhu Y, Yan Y, Ding Y, Song W, Hu L",
+      "publication_date": "2026 Dec",
+      "doi": "10.1002/ps.71185",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42552583/",
+      "source": "PubMed",
+      "abstract": "",
+      "matched_query": "biological control invasive pest",
+      "topic": "pest_management",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Pseudomonas viridiflava antagonizes the cabbage leaf spot pathogen Pseudomonas cannabina via interspecies contact-dependent killing.",
+      "authors": "Zhu Y, Yang W, Tu Y, Zhou X, Xiong C",
+      "publication_date": "2026 Dec",
+      "doi": "10.1002/ps.71166",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42527990/",
+      "source": "PubMed",
+      "abstract": "",
+      "matched_query": "pest outbreak management",
+      "topic": "outbreak_management",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Come together: Data sharing to support one health responses to vector-borne disease threats.",
+      "authors": "Windram F, Kelly S, Modrak S, Dietrich I, Minetti C",
+      "publication_date": "2026 Dec",
+      "doi": "10.1111/mve.70096",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42517546/",
+      "source": "PubMed",
+      "abstract": "",
+      "matched_query": "plant disease outbreak response",
+      "topic": "outbreak_management",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Plant-Based Dietary Patterns and Chronic Obstructive Pulmonary Disease: Mechanisms, Clinical Evidence.",
+      "authors": "Lin ST, Hou YC, Lan CC",
+      "publication_date": "2026",
+      "doi": "10.2147/COPD.S637438",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129725/",
+      "source": "PubMed",
+      "abstract": "",
+      "matched_query": "plant disease management surveillance",
+      "topic": "pest_management",
+      "relevance_score": 0,
+      "labels": [
+        "Other"
+      ]
+    }
+  ]
+}
