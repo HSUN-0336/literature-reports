@@ -3,16 +3,16 @@
 Topic: pest management, invasive pest outbreak management, ecological modelling, surveillance optimization, biological invasion, and pine wood nematode.
 
 ## Summary
-- Total records collected: **84**
+- Total records collected: **91**
 - Search window: last **7** days
-- Generated at UTC: `2026-12-16T02:14:34.523835+00:00`
+- Generated at UTC: `2026-12-16T17:06:56.750342+00:00`
 
 ### Category counts
-- 📚 Other: 39
-- 🐛 Pest management: 18
-- 🔬 Ecological modelling: 17
-- 📡 Surveillance: 11
-- 🌍 Biological invasion: 8
+- 📚 Other: 42
+- 🐛 Pest management: 21
+- 🔬 Ecological modelling: 18
+- 📡 Surveillance: 13
+- 🌍 Biological invasion: 9
 - 🚨 Outbreak response: 3
 - 🌲 Pine wood nematode: 1
 
@@ -33,16 +33,7 @@ Topic: pest management, invasive pest outbreak management, ecological modelling,
 
 ## 🚨 Outbreak response
 
-### 1. MICROBIAL BIOPESTICIDES IN INDIA
-- **Authors**: Raju Krishna Chalannavar, Hosamani PA, Deepika Gupta, Ravindra B. Malabadi
-- **Date**: 2026-12-10
-- **Source**: OpenAlex / World Journal of Advanced Engineering Technology and Sciences
-- **DOI**: `10.30574/wjaets.2026.21.3.0524`
-- **Link**: https://doi.org/10.30574/wjaets.2026.21.3.0524
-- **One-sentence summary**: Biopesticides can be defined as bio-based substances, derived from bacteria, entomopathogenic fungi, plants, nematodes, and viruses, acting against crop pests with different mechanisms of action
-- **Why relevant**: Outbreak response. Matched query: pine wilt disease outbreak management
-
-### 2. Farmland biodiversity monitoring in Europe: Germany
+### 1. Farmland biodiversity monitoring in Europe: Germany
 - **Authors**: Christian Levers, Damien Finn, Sebastian Klimek, Demetra Rákosy, Wiebke Sickel
 - **Date**: 2027-02-23
 - **Source**: OpenAlex / Burleigh Dodds series in agricultural science
@@ -55,7 +46,16 @@ Topic: pest management, invasive pest outbreak management, ecological modelling,
 
 ## 📡 Surveillance
 
-### 1. Prevention of Destructive Fishing in the Waters of Tual City: Effective Surveillance and Law Enforcement Strategies
+### 1. Effector Gene-Based HRM and TaqMan qPCR Assays for Species Diagnosis and Population Genotyping of the Heterobasidion annosum Species Complex
+- **Authors**: Grace Sumampong, Jun‐Jun Liu, Louis Bernier, Simon Francis Shamoun
+- **Date**: 2026-12-12
+- **Source**: OpenAlex / Pathogens
+- **DOI**: `10.3390/pathogens15121306`
+- **Link**: https://doi.org/10.3390/pathogens15121306
+- **One-sentence summary**: The Heterobasidion annosum species complex comprises pathogens of the most destructive root and butt rot disease of conifer forests worldwide
+- **Why relevant**: Surveillance. Matched query: pine wilt disease outbreak management
+
+### 2. Prevention of Destructive Fishing in the Waters of Tual City: Effective Surveillance and Law Enforcement Strategies
 - **Authors**: Suharta ., Sigit Bintoro, Riyan Maulana, Ismi Isti Anah
 - **Date**: 2089
 - **Source**: Crossref / International Journal of Multidisciplinary Research and Growth Evaluation
@@ -64,7 +64,7 @@ Topic: pest management, invasive pest outbreak management, ecological modelling,
 - **One-sentence summary**: <jats:p>Destructive fishing in the waters of Tual City remains a significant environmental and socio-economic issue, threatening marine biodiversity and the livelihoods of local fishermen
 - **Why relevant**: Surveillance. Matched query: Bursaphelenchus xylophilus surveillance
 
-### 2. Epidemiological surveillance and diversity of Streptococcus suis across human, animal, and environmental compartments in Northern Thailand: A one health study
+### 3. Epidemiological surveillance and diversity of Streptococcus suis across human, animal, and environmental compartments in Northern Thailand: A one health study
 - **Authors**: Chayada Sitthidet Tharinjaroen, Terdsak Yano, Nawarat Ninprapha, Yutthathit Pakkulnan, Yotratphop Chueaphopporn
 - **Date**: 2027-6
 - **Source**: Crossref / One Health
@@ -73,7 +73,7 @@ Topic: pest management, invasive pest outbreak management, ecological modelling,
 - **One-sentence summary**: No abstract was available from the metadata source; assess relevance from the title, source, and link.
 - **Why relevant**: Surveillance. Matched query: Bursaphelenchus xylophilus surveillance
 
-### 3. 2. Death and Surveillance on Jim Crow Land
+### 4. 2. Death and Surveillance on Jim Crow Land
 - **Date**: 2027-12-31
 - **Source**: Crossref / Perilous Passages
 - **DOI**: `10.4159/9780674308657-003`
@@ -81,7 +81,7 @@ Topic: pest management, invasive pest outbreak management, ecological modelling,
 - **One-sentence summary**: No abstract was available from the metadata source; assess relevance from the title, source, and link.
 - **Why relevant**: Surveillance. Matched query: Bursaphelenchus xylophilus surveillance
 
-### 4. Selective Lenticular Glucocorticoid Susceptibility and Reversible Nodal-Point Functional Blindness Following Decade-Long Unsupervised Methylprednisolone Exposure in Systemic Lupus Erythematosus
+### 5. Selective Lenticular Glucocorticoid Susceptibility and Reversible Nodal-Point Functional Blindness Following Decade-Long Unsupervised Methylprednisolone Exposure in Systemic Lupus Erythematosus
 - **Authors**: Angel Lim, Putu Anindya Agrasidi, Ni Made Dwipayani, I Made Dwi Surya Wibawa
 - **Date**: 2027-01-30
 - **Source**: OpenAlex / Archives of The Medicine and Case Reports
@@ -90,7 +90,7 @@ Topic: pest management, invasive pest outbreak management, ecological modelling,
 - **One-sentence summary**: Background: Prolonged systemic glucocorticoid exposure in systemic lupus erythematosus (SLE) causes avoidable ocular damage, especially when patients leave specialist follow-up and self-medicate
 - **Why relevant**: Surveillance. Matched query: risk mapping invasive species
 
-### 5. Advances in photothermal nanozymes: from rational design to multifunctional theranostic platforms
+### 6. Advances in photothermal nanozymes: from rational design to multifunctional theranostic platforms
 - **Authors**: ZHANG Peiyao, Qian He
 - **Date**: 2027-01-01
 - **Source**: OpenAlex / Nanoscale Advances
@@ -215,7 +215,16 @@ Topic: pest management, invasive pest outbreak management, ecological modelling,
 
 ## 🐛 Pest management
 
-### 1. Metal-organic frameworks: Intelligent nanoplatforms for sustainable plant bacterial disease management
+### 1. Economically Important Scarab Beetles in Central European Agroecosystems: Biology, Damage, Monitoring, and Integrated Pest Management
+- **Authors**: Luka Batistič, F. Celar, Stanislav Trdan
+- **Date**: 2026-12-15
+- **Source**: OpenAlex / Agronomy
+- **DOI**: `10.3390/agronomy16242536`
+- **Link**: https://doi.org/10.3390/agronomy16242536
+- **One-sentence summary**: Scarab beetles (Coleoptera: Scarabaeidae) represent economically important pests in Central European agricultural, horticultural and forestry systems
+- **Why relevant**: Pest management, Outbreak response, Surveillance, Biological invasion. Matched query: pest eradication containment
+
+### 2. Metal-organic frameworks: Intelligent nanoplatforms for sustainable plant bacterial disease management
 - **Authors**: Rafia Ijaz, Munazza Ijaz, Muhammad Babar Malook, Muhammad Noman, Alhassan M. Alrafaie
 - **Date**: 2026-12-10
 - **Source**: OpenAlex / Materials Today Sustainability
@@ -224,7 +233,7 @@ Topic: pest management, invasive pest outbreak management, ecological modelling,
 - **One-sentence summary**: Bacterial plant diseases significantly threaten global crop productivity and food security
 - **Why relevant**: Pest management. Matched query: pine wilt disease outbreak management
 
-### 2. Is there a disconnect between best practice invasive alien species management and community demand for conservation action?
+### 3. Is there a disconnect between best practice invasive alien species management and community demand for conservation action?
 - **Authors**: Margaret C. Stanley, Imogen E. Bassett, Marie McEntee
 - **Date**: 2026-12-11
 - **Source**: OpenAlex / People and Nature
@@ -233,7 +242,7 @@ Topic: pest management, invasive pest outbreak management, ecological modelling,
 - **One-sentence summary**: Given the global threat of invasive species impacts on people, economies and biodiversity, best practice invasive alien species (IAS) management strategies have been developed to prioritise and manage threats cost‐effectively
 - **Why relevant**: Pest management, Biological invasion. Matched query: pest eradication containment
 
-### 3. Artificial intelligence and machine learning in agri-food systems: A comprehensive review of technological frontiers, socio-ethical barriers, and future roadmaps
+### 4. Artificial intelligence and machine learning in agri-food systems: A comprehensive review of technological frontiers, socio-ethical barriers, and future roadmaps
 - **Authors**: Mohsen Abbod, Naser Safaie, Safaa N. Hussein
 - **Date**: 2027-01-01
 - **Source**: OpenAlex / DYSONA – Applied Science
@@ -242,7 +251,16 @@ Topic: pest management, invasive pest outbreak management, ecological modelling,
 - **One-sentence summary**: Economic prosperity and human health heavily depend upon a stable food supply chain in agriculture
 - **Why relevant**: Pest management, Surveillance. Matched query: forest pest management outbreak
 
-### 4. Strategies for resolving the phytonematode crisis in Egyptian agroecosystems: from field-level dynamics to next-generation molecular and biotechnological interventions
+### 5. Essential Oils Against Rodents and Nematodes
+- **Authors**: Sabela Fernandez-Sanchez, Anton Soria-López, Alejandro Saavedra, Juan Carlos Mejuto, María García-Martí
+- **Date**: 2026-12-14
+- **Source**: OpenAlex / Plants
+- **DOI**: `10.3390/plants15243972`
+- **Link**: https://doi.org/10.3390/plants15243972
+- **One-sentence summary**: This review emphasizes the potential of secondary metabolites derived from plants, mainly essential oils (EOs) and their volatile compounds as tools for agricultural pest management
+- **Why relevant**: Pest management. Matched query: Bursaphelenchus xylophilus surveillance
+
+### 6. Strategies for resolving the phytonematode crisis in Egyptian agroecosystems: from field-level dynamics to next-generation molecular and biotechnological interventions
 - **Authors**: Neveen Atta Elhamouly, Nehal Atta, Deliang Peng
 - **Date**: 2026-12-14
 - **Source**: OpenAlex / Phytopathology Research
@@ -251,7 +269,7 @@ Topic: pest management, invasive pest outbreak management, ecological modelling,
 - **One-sentence summary**: Plant-parasitic nematodes (PPNs) pose a significant danger to Egypt’s agricultural progress, a dilemma aggravated by climate-driven hypervirulence and the forced removal of traditional chemical nematicides under rigorous EU Maximum Residue Limits (MRLs)
 - **Why relevant**: Pest management, Surveillance, Biological invasion. Matched query: Bursaphelenchus xylophilus surveillance
 
-### 5. Integrated Ecological Strategies for the Management of Fruit Flies (Bactrocera dorslis spp.) in Citrus Agroecosystems
+### 7. Integrated Ecological Strategies for the Management of Fruit Flies (Bactrocera dorslis spp.) in Citrus Agroecosystems
 - **Authors**: Azeem Maqsood, Muhammad Talha Bin Zahid, Hafiz Muhammad Usman, Waqar Sattar, Umer Raza
 - **Date**: 2026-12-29
 - **Source**: OpenAlex / Planta Animalia
@@ -260,7 +278,7 @@ Topic: pest management, invasive pest outbreak management, ecological modelling,
 - **One-sentence summary**: Fruit flies (Bactrocera dorsalis spp.) represent one of the most destructive pest complexes in citrus agroecosystems, causing severe yield losses, quality deterioration, and restrictions on international market access
 - **Why relevant**: Pest management. Matched query: outbreak prediction invasive pest
 
-### 6. 23. A Pandemic of Containment
+### 8. 23. A Pandemic of Containment
 - **Date**: 2027-12-31
 - **Source**: Crossref / Why Did I Not Die with My Family?
 - **DOI**: `10.18574/nyu/9781685901844.003.0032`
@@ -268,7 +286,16 @@ Topic: pest management, invasive pest outbreak management, ecological modelling,
 - **One-sentence summary**: No abstract was available from the metadata source; assess relevance from the title, source, and link.
 - **Why relevant**: Pest management. Matched query: pest eradication containment
 
-### 7. Biopesticide development based on strains of Metarhizium anisopliae for the biological control of white grubs [Phyllophaga sp.]
+### 9. Food Safety in Greenhouse Vegetable Production: Hazards, Contamination Pathways, Production-System Effects and Risk Management
+- **Authors**: Theodora Makraki, Georgia Ntatsi, Evangelos Giannothanasis, Ioannis Karavidas, Dimitrios Fanourakis
+- **Date**: 2026-12-13
+- **Source**: OpenAlex / Plants
+- **DOI**: `10.3390/plants15243964`
+- **Link**: https://doi.org/10.3390/plants15243964
+- **One-sentence summary**: Greenhouse vegetable production provides greater control over the crop environment and production inputs but does not inherently ensure food safety
+- **Why relevant**: Pest management. Matched query: pest eradication containment
+
+### 10. Biopesticide development based on strains of Metarhizium anisopliae for the biological control of white grubs [Phyllophaga sp.]
 - **Authors**: Jocelin Montes-Sierra, César Guigón-López, Edel Torres-Torres, Martín Armando Alonso-Gómez
 - **Date**: 2026-12-30
 - **Source**: OpenAlex / Revista del Desarrollo Tecnologico
@@ -277,7 +304,7 @@ Topic: pest management, invasive pest outbreak management, ecological modelling,
 - **One-sentence summary**: Phyllophaga sp
 - **Why relevant**: Pest management. Matched query: pine wood nematode management
 
-### 8. Investigating the Non-carcinogenic Risk and Hazard Quotient of Heavy Metals in High-traffic Districts of Tehran Metropolis, Iran
+### 11. Investigating the Non-carcinogenic Risk and Hazard Quotient of Heavy Metals in High-traffic Districts of Tehran Metropolis, Iran
 - **Authors**: , Azam Mahdipour, Mojgan Zaeimdar, , Mohammad Sadegh Sekhavatjou
 - **Date**: 2121-10-1
 - **Source**: Crossref / Journal of Advances in Environmental Health Research
@@ -286,41 +313,14 @@ Topic: pest management, invasive pest outbreak management, ecological modelling,
 - **One-sentence summary**: <jats:p>Background: This study aimed to investigate the concentrations of heavy metals bound to airborne Particulate Matter (PM) in high-traffic districts of Tehran, Iran, and to determine the carcinogenic risk and Hazard Quotient (HQ) of these metals using a descriptive-appli...
 - **Why relevant**: Pest management. Matched query: risk mapping invasive species
 
-### 9. A decade of organic horticulture at the Geneva Botanic Garden
-- **Authors**: Nicolas Freyre, Frédéric Bieri, Vincent Goldschmid, Vincent Herpailler, Daniel Tecklenburg
-- **Date**: 2026-12-11
-- **Source**: OpenAlex / Sibbaldia The International Journal Of Botanic Garden Horticulture
-- **DOI**: `10.24823/sibbaldia.2026.3664`
-- **Link**: https://doi.org/10.24823/sibbaldia.2026.3664
-- **One-sentence summary**: For more than two centuries, the Geneva Botanic Garden has been a centre of excellence for the cultivation and conservation of plants from around the globe
+### 12. Enhancing forest heterogeneity increases soil fungal diversity with variable responses among major functional groups
+- **Authors**: Claus Bässler, Petr Baldrián, Jörg C. Müller, Marc W. Cadotte, Anne Chao
+- **Date**: 2026-12-15
+- **Source**: OpenAlex / Nature Communications
+- **DOI**: `10.1038/s41467-026-80478-9`
+- **Link**: https://doi.org/10.1038/s41467-026-80478-9
+- **One-sentence summary**: Soil fungi form the backbone of forest ecosystems through their high diversity and ecological functions
 - **Why relevant**: Pest management. Matched query: pine wood nematode management
-
-### 10. Are the mosquito and vector control programs economic effective?
-- **Authors**: Lambros Tsourgiannis, Despoina Chatzipanagiotou
-- **Date**: 2117-1-1
-- **Source**: Crossref / International Journal of Strategic Innovative Marketing
-- **DOI**: `10.15556/ijsim.04.03.002`
-- **Link**: https://doi.org/10.15556/ijsim.04.03.002
-- **One-sentence summary**: No abstract was available from the metadata source; assess relevance from the title, source, and link.
-- **Why relevant**: Pest management. Matched query: biological control invasive pest
-
-### 11. Theory of Planned Behaviour: the Intention-Behaviour Relationship and the Perceived Behavioural Control (PBC) Relationship with Intention and Behaviour
-- **Authors**: Stavros Kiriakidis
-- **Date**: 2115-10-1
-- **Source**: Crossref / International Journal of Strategic Innovative Marketing
-- **DOI**: `10.15556/ijsim.02.03.004`
-- **Link**: https://doi.org/10.15556/ijsim.02.03.004
-- **One-sentence summary**: No abstract was available from the metadata source; assess relevance from the title, source, and link.
-- **Why relevant**: Pest management. Matched query: biological control invasive pest
-
-### 12. Comparison of Locus of Control Behaviour Scores in Normal and Individuals with stuttering – A new way to Approach Stuttering Disorder for Speech – Language Pathologists
-- **Authors**: Sachin B. Kumbhar, Dipti Gupta
-- **Date**: 2106-6-20
-- **Source**: Crossref / International Journal Of Community Health And Medical Research
-- **DOI**: `10.21276/ijchmr.2016.2.2.07`
-- **Link**: https://doi.org/10.21276/ijchmr.2016.2.2.07
-- **One-sentence summary**: No abstract was available from the metadata source; assess relevance from the title, source, and link.
-- **Why relevant**: Pest management. Matched query: biological control invasive pest
 
 ---
 
@@ -384,7 +384,16 @@ Topic: pest management, invasive pest outbreak management, ecological modelling,
 - **One-sentence summary**: The efficiency of honey production in apiaries depends largely on the work capacity and health of the bees in charge of this activity
 - **Why relevant**: Other. Matched query: integrated pest management invasive pest
 
-### 2. Species-specific seasonal variation in faecal cortisol metabolites of four ungulate species in the Bieszczady Mountains (Poland)
+### 2. Integrated Management of Major Insect Pests in Tropical Crops: Challenges, Sustainable Strategies, and Emerging Technologies.
+- **Authors**: Yuan D, Shahid S, Xie Y, Jiang WW, Li F
+- **Date**: 2026 Dec 16
+- **Source**: PubMed
+- **DOI**: `10.1021/acs.jafc.6c08505`
+- **Link**: https://doi.org/10.1021/acs.jafc.6c08505
+- **One-sentence summary**: No abstract was available from the metadata source; assess relevance from the title, source, and link.
+- **Why relevant**: Other. Matched query: pest outbreak management
+
+### 3. Species-specific seasonal variation in faecal cortisol metabolites of four ungulate species in the Bieszczady Mountains (Poland)
 - **Authors**: Adam Wójcicki, Bogna Malinowska, Justyna Fidler, Anna Tereba, Marcin Jachym
 - **Date**: 2027-01-01
 - **Source**: OpenAlex / Hystrix
@@ -393,7 +402,16 @@ Topic: pest management, invasive pest outbreak management, ecological modelling,
 - **One-sentence summary**: Nature-based tourism is often promoted as compatible with biodiversity conservation, yet its physiological correlates in wildlife remain incompletely understood
 - **Why relevant**: Other. Matched query: integrated pest management invasive pest
 
-### 3. Plant Biotechnology for Disease and Pest Resistance: A Review
+### 4. Environmental risk assessment of wild ungulates: a review of risks, impacts and management
+- **Authors**: Anders Mårell, Christophe Baltzinger, Nadège C. Bonnot, Vincent Bourret, Éric Guinard
+- **Date**: 2026-12-15
+- **Source**: OpenAlex / Environmental Reviews
+- **DOI**: `10.1139/er-2026-0021`
+- **Link**: https://doi.org/10.1139/er-2026-0021
+- **One-sentence summary**: Wild ungulates inhabit diverse biomes and play crucial ecological roles, contributing to ecosystem dynamics and providing benefits to human society
+- **Why relevant**: Other. Matched query: pine wood nematode management
+
+### 5. Plant Biotechnology for Disease and Pest Resistance: A Review
 - **Authors**: Dr. Chitra Pant
 - **Date**: 2027-12-31
 - **Source**: Crossref / Research Advances in Plant Biotechnology (Volume 1)
@@ -402,7 +420,7 @@ Topic: pest management, invasive pest outbreak management, ecological modelling,
 - **One-sentence summary**: No abstract was available from the metadata source; assess relevance from the title, source, and link.
 - **Why relevant**: Other. Matched query: pest eradication containment
 
-### 4. Biotechnology Approaches for Disease and Pest Resistance
+### 6. Biotechnology Approaches for Disease and Pest Resistance
 - **Authors**: Gaje Sai Kiran, Jatoth Rajender, B. Sathish
 - **Date**: 2027-12-31
 - **Source**: Crossref / Research Advances in Plant Biotechnology (Volume 1)
@@ -411,7 +429,7 @@ Topic: pest management, invasive pest outbreak management, ecological modelling,
 - **One-sentence summary**: No abstract was available from the metadata source; assess relevance from the title, source, and link.
 - **Why relevant**: Other. Matched query: pest eradication containment
 
-### 5. Opinion of citizens in Primary Health Care management and offered services by Local Authorities
+### 7. Opinion of citizens in Primary Health Care management and offered services by Local Authorities
 - **Authors**: George Pierrakos, A Goula, D Latdou, C Platis, M Sarris
 - **Date**: 2117-1-1
 - **Source**: Crossref / International Journal of Strategic Innovative Marketing
@@ -420,7 +438,7 @@ Topic: pest management, invasive pest outbreak management, ecological modelling,
 - **One-sentence summary**: No abstract was available from the metadata source; assess relevance from the title, source, and link.
 - **Why relevant**: Other. Matched query: ecological modelling pest management
 
-### 6. Conflict Management Research and Cross-Functional Relationships: An Integrative Review and Synthesis
+### 8. Conflict Management Research and Cross-Functional Relationships: An Integrative Review and Synthesis
 - **Authors**: Panagiotis Polychroniou, Panagiotis Trivellas, Aggelos Baxevanis
 - **Date**: 2116-7-4
 - **Source**: Crossref / International Journal of Strategic Innovative Marketing
@@ -429,7 +447,7 @@ Topic: pest management, invasive pest outbreak management, ecological modelling,
 - **One-sentence summary**: No abstract was available from the metadata source; assess relevance from the title, source, and link.
 - **Why relevant**: Other. Matched query: ecological modelling pest management
 
-### 7. Coccidia as biomarkers of dispersal and gene flow across the Andes: First record of the trans-Andean Isospora hyloctistum in the Atlantic Forest
+### 9. Coccidia as biomarkers of dispersal and gene flow across the Andes: First record of the trans-Andean Isospora hyloctistum in the Atlantic Forest
 - **Authors**: Carlos Nei Ortúzar-Ferreira, Leandro Dorna-Santos, Mariana de S. Oliveira, Thiago F. Martins, Viviane M. de Lima
 - **Date**: 2027-4
 - **Source**: Crossref / Parasitology International
@@ -438,16 +456,16 @@ Topic: pest management, invasive pest outbreak management, ecological modelling,
 - **One-sentence summary**: No abstract was available from the metadata source; assess relevance from the title, source, and link.
 - **Why relevant**: Other. Matched query: Monochamus galloprovincialis dispersal
 
-### 8. Closing the evidence-to-action gap in jackfruit disease management: a structured evidence map and management-validation framework.
-- **Authors**: Guo J, Huang M, Feng L, Zhou X, Chen C
-- **Date**: 2026 Dec 9
+### 10. Integrating reflective mulch in management of Scirtothrips dorsalis Hood in strawberries.
+- **Authors**: Gireesh M, Agehara S, Wang W, Smith H, Lahiri S
+- **Date**: 2026 Dec 15
 - **Source**: PubMed
-- **DOI**: `10.1002/ps.71570`
-- **Link**: https://doi.org/10.1002/ps.71570
+- **DOI**: `10.1002/ps.71561`
+- **Link**: https://doi.org/10.1002/ps.71561
 - **One-sentence summary**: No abstract was available from the metadata source; assess relevance from the title, source, and link.
-- **Why relevant**: Other. Matched query: plant disease management surveillance
+- **Why relevant**: Other. Matched query: integrated pest management invasive pest
 
-### 9. Effect of Drought Stress, Soil Salinity, P. indica, and MWCNs on Biodegradation of Diesel Oil in the Pb- and Cd-Polluted Soil Under Cultivation of Triticale Plant
+### 11. Effect of Drought Stress, Soil Salinity, P. indica, and MWCNs on Biodegradation of Diesel Oil in the Pb- and Cd-Polluted Soil Under Cultivation of Triticale Plant
 - **Authors**: , Amir Hossein Baghaie
 - **Date**: 2121-10-1
 - **Source**: Crossref / Journal of Advances in Environmental Health Research
@@ -456,7 +474,7 @@ Topic: pest management, invasive pest outbreak management, ecological modelling,
 - **One-sentence summary**: <jats:p>Background: Today, soil pollution with heavy metals and petroleum compounds is one of the main environmental problems
 - **Why relevant**: Other. Matched query: plant disease management surveillance
 
-### 10. Approaching Reading Clubs from a historical and sociological perspective
+### 12. Approaching Reading Clubs from a historical and sociological perspective
 - **Authors**: Georgios Bikos, Panagiota Papadimitriou
 - **Date**: 2115-12-30
 - **Source**: Crossref / International Journal on Integrated Information Management
@@ -464,24 +482,6 @@ Topic: pest management, invasive pest outbreak management, ecological modelling,
 - **Link**: https://doi.org/10.15556/ijiim.02.02.004
 - **One-sentence summary**: No abstract was available from the metadata source; assess relevance from the title, source, and link.
 - **Why relevant**: Other. Matched query: ecological modelling pest management
-
-### 11. Library anxiety among undergraduate students in Greece
-- **Authors**: Konstantinos-Anastasios Doris, Paraskevi-Anna Provata, Eftichia Vraimaki
-- **Date**: 2115-12-30
-- **Source**: Crossref / International Journal on Integrated Information Management
-- **DOI**: `10.15556/ijiim.02.02.003`
-- **Link**: https://doi.org/10.15556/ijiim.02.02.003
-- **One-sentence summary**: No abstract was available from the metadata source; assess relevance from the title, source, and link.
-- **Why relevant**: Other. Matched query: ecological modelling pest management
-
-### 12. Individual and contextual variables affecting entrepreneurship, innovation and application of new technologies in Greece. Case study from the Greek tourism and transport sector
-- **Authors**: Vicky Katsoni, Alexandros Sahinidis
-- **Date**: 2115-12-30
-- **Source**: Crossref / International Journal on Integrated Information Management
-- **DOI**: `10.15556/ijiim.02.02.002`
-- **Link**: https://doi.org/10.15556/ijiim.02.02.002
-- **One-sentence summary**: No abstract was available from the metadata source; assess relevance from the title, source, and link.
-- **Why relevant**: Other. Matched query: individual-based model invasive pest
 
 ---
 
